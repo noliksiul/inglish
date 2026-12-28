@@ -21,7 +21,7 @@ const DEFAULT_STATE = {
   aiExams: {}
 };
 
-const STORAGE_KEY = "arena_v8_state";
+const STORAGE_KEY = "arena_v9_state";
 let state = Object.assign({}, DEFAULT_STATE, JSON.parse(localStorage.getItem(STORAGE_KEY) || localStorage.getItem("arena_v6_state") || "{}"));
 if (!Array.isArray(state.reviewQueue)) state.reviewQueue = [];
 if (!state.unitProgress || typeof state.unitProgress !== "object") state.unitProgress = {};
@@ -239,25 +239,34 @@ function updateBubbles(en, es = "", speaker = "both") {
   bOl.classList.remove("active-bubble", "muted-bubble");
   bMi.classList.remove("active-bubble", "muted-bubble");
 
+  const trElOl = document.getElementById("bubbleOliverTr");
+  const trElMi = document.getElementById("bubbleMiaTr");
+  const trCurrent = (document.getElementById("stageTr")?.textContent || "").replace(/^🇪🇸\s*/, "");
   if (speaker === "oliver") {
     tOl.textContent = en;
     eOl.textContent = es ? "🗣 " + es : "";
+    if (trElOl) trElOl.textContent = trCurrent ? "🇪🇸 " + trCurrent : "";
     bOl.classList.add("active-bubble");
     bMi.classList.add("muted-bubble");
-    tMi.textContent = "Escuchando a Oliver...";
-    eMi.textContent = "";
+    tMi.textContent = "And you — listening to Oliver...";
+    eMi.textContent = "🗣 And iú — lí-se-ning tu Ó-li-ver...";
+    if (trElMi) trElMi.textContent = "🇪🇸 Y tú — escuchando a Oliver...";
   } else if (speaker === "mia") {
     tMi.textContent = en;
     eMi.textContent = es ? "🗣 " + es : "";
+    if (trElMi) trElMi.textContent = trCurrent ? "🇪🇸 " + trCurrent : "";
     bMi.classList.add("active-bubble");
     bOl.classList.add("muted-bubble");
-    tOl.textContent = "Escuchando a Mia...";
-    eOl.textContent = "";
+    tOl.textContent = "For you — listening to Mia...";
+    eOl.textContent = "🗣 For iú — lí-se-ning tu Mí-a...";
+    if (trElOl) trElOl.textContent = "🇪🇸 Para ti — escuchando a Mia...";
   } else {
     tOl.textContent = en;
     eOl.textContent = es ? "🗣 " + es : "";
-    tMi.textContent = "Repaso conjunto (en-US)";
-    eMi.textContent = "";
+    if (trElOl) trElOl.textContent = trCurrent ? "🇪🇸 " + trCurrent : "";
+    tMi.textContent = "And you — repeat together!";
+    eMi.textContent = "🗣 And iú — ri-pít tu-gué-der!";
+    if (trElMi) trElMi.textContent = "🇪🇸 Y tú — ¡repitan juntos!";
     bOl.classList.add("active-bubble");
     bMi.classList.add("active-bubble");
   }
@@ -302,22 +311,32 @@ function speakText(text, rate = 1.0, speaker = "oliver", onEndCb = null) {
     return;
   }
 
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = speaker === "mia" ? "en-US" : "en-GB";
-  u.rate = rate;
-  let finished = false;
-  const done = () => {
-    if (finished) return;
-    finished = true;
-    if (sceneTimer) { clearTimeout(sceneTimer); sceneTimer = null; }
-    ol.classList.remove("talking");
-    mi.classList.remove("talking");
-    if (onEndCb) onEndCb();
-  };
-  u.onend = done;
-  u.onerror = done;
-  window.speechSynthesis.speak(u);
-  sceneTimer = setTimeout(done, Math.max(3800, text.length * 145 / rate));
+  try {
+    window.speechSynthesis.getVoices();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = speaker === "mia" ? "en-US" : "en-GB";
+    u.rate = rate;
+    let finished = false;
+    const done = () => {
+      if (finished) return;
+      finished = true;
+      if (sceneTimer) { clearTimeout(sceneTimer); sceneTimer = null; }
+      ol.classList.remove("talking");
+      mi.classList.remove("talking");
+      if (onEndCb) onEndCb();
+    };
+    u.onend = done;
+    u.onerror = done;
+    window.speechSynthesis.speak(u);
+    sceneTimer = setTimeout(done, Math.max(2600, text.length * 130 / rate));
+  } catch (err) {
+    const fallbackMs = Math.max(1800, text.length * 75 / rate);
+    sceneTimer = setTimeout(() => {
+      ol.classList.remove("talking");
+      mi.classList.remove("talking");
+      if (onEndCb) onEndCb();
+    }, fallbackMs);
+  }
 }
 
 function speakCurrent(rate) {
@@ -589,7 +608,9 @@ function repeatSceneLine() {
 }
 
 function initDictation(render = true) {
-  const pool = currentUnit().vocab.slice().sort(() => Math.random() - 0.5);
+  const u = currentUnit();
+  const basePool = (u.vocab && u.vocab.length >= 10) ? u.vocab.slice() : u.vocab.slice();
+  const pool = basePool.sort(() => Math.random() - 0.5);
   state.dictWords = pool.slice(0, 10);
   state.dictIdx = 0;
   state.dictScore = 0;
@@ -641,9 +662,21 @@ function renderDictation() {
     <div class="row">
       <input type="text" id="dictInput" placeholder="Escribe exactamente lo que escuchas..." onkeydown="if(event.key==='Enter')checkDictation()" />
       <button class="ok" onclick="checkDictation()">Validar</button>
+      <button class="sec" onclick="skipDictation()">Saltar →</button>
     </div>
     ${histHtml}
   `;
+}
+
+
+function skipDictation() {
+  const w = state.dictWords[state.dictIdx];
+  if (!w) return;
+  addToReview(w[0], w[1], w[2], "Dictado " + currentUnit().id);
+  state.dictHistory.push({ target: w[0], typed: "(saltada)", ok: false });
+  state.dictIdx++;
+  saveState();
+  renderDictation();
 }
 
 function checkDictation() {
@@ -919,28 +952,28 @@ function renderExam() {
     </div>
     ${mcqList.map((m, i) => `
       <div class="subcard" style="margin-top:${i===0?12:0}px;">
-        <span class="tag">Part 1 • Multiple Choice #${i + 1}</span>
+        <span class="tag">${u.id} • Part 1 Multiple Choice #${i + 1}</span>
         <div><strong>${m.q}</strong></div>
         ${m.opts.map((o, j) => `<label class="exam-opt"><input type="radio" name="ex_mcq_${i}" value="${j}" /> <span>${o}</span></label>`).join("")}
       </div>
     `).join("")}
     ${clozeList.map((c, i) => `
       <div class="subcard">
-        <span class="tag">Part 2 • Open Cloze #${i + 1}</span>
+        <span class="tag">${u.id} • Part 2 Open Cloze #${i + 1}</span>
         <div><strong>${c.text}</strong></div>
         <input type="text" id="ex_cloze_${i}" placeholder="Tu palabra..." style="margin-top:6px;" />
       </div>
     `).join("")}
     ${wfList.map((w, i) => `
       <div class="subcard">
-        <span class="tag">Part 3 • Word Formation #${i + 1}</span>
+        <span class="tag">${u.id} • Part 3 Word Formation #${i + 1}</span>
         <div><strong>${w.prompt}</strong> <span class="tag">${w.root}</span></div>
         <input type="text" id="ex_wf_${i}" placeholder="Forma derivada..." style="margin-top:6px;" />
       </div>
     `).join("")}
     ${kwtList.map((k, i) => `
       <div class="subcard">
-        <span class="tag">Part 4 • Key Word Transformation #${i + 1}</span>
+        <span class="tag">${u.id} • Part 4 Key Word Transformation #${i + 1}</span>
         <div>${k.orig}</div>
         <div style="margin:6px 0;"><strong>Palabra clave:</strong> <span class="tag">${k.key}</span></div>
         <div>${k.prefix} <input type="text" id="ex_kwt_${i}" placeholder="2 a 5 palabras..." style="max-width:260px;display:inline-block;" /> ${k.suffix}</div>

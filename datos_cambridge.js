@@ -14,8 +14,18 @@ const LEVELS = [
         readingEs: "Ai iú-shua-li ueik ap at sé-ven, drink kó-fi in de mór-ning, and start uérk at náin. Mí-a uérks from jóum on Mán-deis.",
         readingTr: "Normalmente me despierto a las siete, tomo café por la mañana y empiezo a trabajar a las nueve. Mia trabaja desde casa los lunes.",
         tip: "En tercera persona singular (he/she/it) siempre agrega '-s' o '-es' al verbo en afirmativo.",
-        vocab: [
+        vocab: [,
           ["routine","ru-tín","rutina"],
+          ["schedule","ské-diul","horario"],
+          ["weekday","uík-dei","día entre semana"],
+          ["morning","mór-ning","mañana"],
+          ["afternoon","af-ter-nún","tarde"],
+          ["evening","ív-ning","noche"],
+          ["coffee","kó-fi","café"],
+          ["breakfast","brék-fast","desayuno"],
+          ["commute","ko-miút","traslado"],
+          ["always","ól-ueis","siempre"]
+        ],
           ["afternoon","af-ter-nún","tarde"],
           ["evening","ív-ning","noche"]
         ],
@@ -59,8 +69,18 @@ const LEVELS = [
         readingEs: "Rait náu, ai am rí-ding an Ín-glish ár-ti-kol and Ó-li-ver is pri-pé-ring de pre-sen-téi-shon. Ui ar not uó-ching ti-ví at de móu-ment.",
         readingTr: "Ahora mismo estoy leyendo un artículo en inglés y Oliver está preparando la presentación. No estamos viendo televisión en este momento.",
         tip: "Usa Presente Continuo para lo que ocurre AHORA ('now', 'at the moment', 'look!'), no para hábitos permanentes.",
-        vocab: [
+        vocab: [,
           ["moment","móu-ment","momento"],
+          ["screen","skrin","pantalla"],
+          ["draft","draft","borrador"],
+          ["meeting","mí-ting","reunión"],
+          ["notes","nóuts","notas"],
+          ["slides","sláids","diapositivas"],
+          ["calling","kó-ling","llamando"],
+          ["quiet","kuái-et","tranquilo / silencioso"],
+          ["busy","bí-zi","ocupado"],
+          ["today","tu-déi","hoy"]
+        ],
           ["screen","skrin","pantalla"],
           ["draft","draft","borrador"]
         ],
@@ -104,8 +124,18 @@ const LEVELS = [
         readingEs: "Der is sam milk in de frich, and der ar zri á-pols on de téi-bol. Ui du not jav é-ni shú-gar left.",
         readingTr: "Hay algo de leche en el refrigerador y hay tres manzanas sobre la mesa. No nos queda nada de azúcar.",
         tip: "Sustantivos como 'water', 'information', 'money' y 'advice' son incontables en inglés (siempre en singular).",
-        vocab: [
+        vocab: [,
           ["fridge","frich","refrigerador"],
+          ["cup","kap","taza"],
+          ["plate","pleit","plato"],
+          ["apple","á-pol","manzana"],
+          ["sugar","shú-gar","azúcar"],
+          ["bread","bred","pan"],
+          ["water","uó-ter","agua"],
+          ["bottle","bó-tol","botella"],
+          ["chair","cher","silla"],
+          ["table","téi-bol","mesa"]
+        ],
           ["cup","kap","taza"],
           ["plate","pleit","plato"]
         ],
@@ -149,8 +179,18 @@ const LEVELS = [
         readingEs: "Ai kan spik Spá-nish and a lí-tol Ín-glish. De mé-trou is fás-ter dan de bas, and dis jou-tél is mor kóm-for-ta-bol dan di óuld uan.",
         readingTr: "Puedo hablar español y un poco de inglés. El metro es más rápido que el autobús y este hotel es más cómodo que el anterior.",
         tip: "Nunca uses 'more' junto con '-er' (es 'faster', NO 'more faster').",
-        vocab: [
+        vocab: [,
           ["faster","fás-ter","más rápido"],
+          ["station","stéi-shon","estación"],
+          ["seat","sit","asiento"],
+          ["ticket","tí-ket","boleto"],
+          ["metro","mé-trou","metro"],
+          ["cheaper","chí-per","más barato"],
+          ["noisy","nói-si","ruidoso"],
+          ["friendly","frénd-li","amable"],
+          ["travel","trá-vel","viajar"],
+          ["arrive","a-ráiv","llegar"]
+        ],
           ["station","stéi-shon","estación"],
           ["seat","sit","asiento"]
         ],
@@ -201,8 +241,18 @@ const LEVELS = [
         readingEs: "Yes-ter-déi ui ví-si-ted de miu-zí-am and tuk greit fóu-tous. Tu-mó-rou ui ar góu-ing tu trá-vel tu Pué-bla bai bas.",
         readingTr: "Ayer visitamos el museo y tomamos excelentes fotos. Mañana vamos a viajar a Puebla en autobús.",
         tip: "Después de 'didn't' o 'Did', el verbo regresa siempre a su forma base ('didn't go', NO 'didn't went').",
-        vocab: [
+        vocab: [,
           ["journey","yér-ni","viaje"],
+          ["hotel","jou-tél","hotel"],
+          ["luggage","lá-guich","equipaje"],
+          ["suitcase","sút-keis","maleta"],
+          ["museum","miu-zí-am","museo"],
+          ["weekend","uík-end","fin de semana"],
+          ["return","ri-térn","regreso / ida y vuelta"],
+          ["traffic","trá-fik","tráfico"],
+          ["photo","fóu-tou","foto"],
+          ["pack","pak","empacar"]
+        ],
           ["hotel","jou-tél","hotel"],
           ["luggage","lá-guich","equipaje"]
         ],
@@ -246,8 +296,18 @@ const LEVELS = [
         readingEs: "Ai uós uó-king jóum uen it stár-ted tu rein. Uáil Ó-li-ver uós kú-king dí-ner, Mí-a kold uiz greit nius.",
         readingTr: "Estaba caminando a casa cuando empezó a llover. Mientras Oliver preparaba la cena, Mia llamó con buenas noticias.",
         tip: "Usa 'while' antes de la acción larga (was/were + -ing) y 'when' antes del evento corto en pasado simple.",
-        vocab: [
+        vocab: [,
           ["suddenly","sá-den-li","de repente"],
+          ["storm","storm","tormenta"],
+          ["signal","síg-nal","señal"],
+          ["rain","rein","lluvia"],
+          ["power","páu-er","energía / luz"],
+          ["file","fáil","archivo"],
+          ["relief","ri-líf","alivio"],
+          ["dinner","dí-ner","cena"],
+          ["walk","uok","caminar"],
+          ["save","seiv","guardar / ahorrar"]
+        ],
           ["storm","storm","tormenta"],
           ["signal","síg-nal","señal"]
         ],
@@ -291,8 +351,18 @@ const LEVELS = [
         readingEs: "Dis is de best ká-fei in de néi-bor-jud. It is not as iks-pén-siv as de dáun-taun jou-tél, and de sér-vis is de moust frénd-li.",
         readingTr: "Esta es la mejor cafetería del vecindario. No es tan cara como el hotel del centro y el servicio es el más amable.",
         tip: "No olvides usar siempre 'the' antes de un superlativo ('the best', 'the biggest', 'the most useful').",
-        vocab: [
+        vocab: [,
           ["neighbourhood","néi-bor-jud","vecindario"],
+          ["menu","mé-niu","menú"],
+          ["table","téi-bol","mesa"],
+          ["crowded","kráu-ded","lleno de gente"],
+          ["popular","pó-piu-lar","popular"],
+          ["expensive","iks-pén-siv","caro"],
+          ["service","sér-vis","servicio"],
+          ["dish","dísh","platillo"],
+          ["order","ór-der","pedir / orden"],
+          ["best","best","el mejor"]
+        ],
           ["menu","mé-niu","menú"],
           ["table","téi-bol","mesa"]
         ],
@@ -336,8 +406,18 @@ const LEVELS = [
         readingEs: "Iu shud bring a yá-ket bi-kós it mait rein léi-ter. Tu-mó-rou ui jav tu fí-nish de form, bat ui dont jav tu send it an-tíl Mán-dei.",
         readingTr: "Deberías traer chamarra porque podría llover más tarde. Mañana tenemos que terminar el formulario, pero no tenemos que enviarlo hasta el lunes.",
         tip: "Después de 'should', 'might' y 'will', el verbo va siempre en forma base sin 'to' ni '-s'.",
-        vocab: [
+        vocab: [,
           ["jacket","yá-ket","chamarra"],
+          ["alarm","a-lárm","alarma"],
+          ["forecast","fór-kast","pronóstico"],
+          ["weather","ué-der","clima"],
+          ["rest","rest","descanso"],
+          ["form","form","formulario"],
+          ["tired","táierd","cansado"],
+          ["check","chek","revisar"],
+          ["send","send","enviar"],
+          ["maybe","méi-bi","quizá"]
+        ],
           ["alarm","a-lárm","alarma"],
           ["forecast","fór-kast","pronóstico"]
         ],
@@ -388,8 +468,18 @@ const LEVELS = [
         readingEs: "Ai jav livd in Mé-ji-kou Sí-ti for yirs, and ai ví-si-ted Pué-bla last Mei. Jav iu fí-nisht de ri-pórt yet?",
         readingTr: "He vivido en Ciudad de México por años y visité Puebla el mayo pasado. ¿Ya terminaste el reporte?",
         tip: "Usa 'for' con duración (three years) y 'since' con punto de inicio (2024, Monday).",
-        vocab: [
-          ["already","ol-ré-di","ya (afirmativo)"],
+        vocab: [,
+          ["already","ol-ré-di","ya"],
+          ["feedback","fíd-bak","retroalimentación"],
+          ["milestone","máil-stoun","hito"],
+          ["deadline","déd-lain","fecha límite"],
+          ["report","ri-pórt","reporte"],
+          ["experience","iks-pí-ri-ans","experiencia"],
+          ["improve","im-prúv","mejorar"],
+          ["since","sins","desde"],
+          ["yet","yet","todavía / ya"],
+          ["twice","tuáis","dos veces"]
+        ],
           ["feedback","fíd-bak","retroalimentación"],
           ["milestone","máil-stoun","hito"]
         ],
@@ -433,8 +523,18 @@ const LEVELS = [
         readingEs: "If it reins, ui uil teik de mé-trou. If ai jad mor fri taim, ai uud trá-vel mor ó-fen.",
         readingTr: "Si llueve, tomaremos el metro. Si tuviera más tiempo libre, viajaría más seguido.",
         tip: "En el 2do condicional usa 'If I were...' en contextos formales o de examen Cambridge.",
-        vocab: [
+        vocab: [,
           ["unless","an-lés","a menos que"],
+          ["trade-off","tréid-of","compensación"],
+          ["backup","bá-kap","respaldo"],
+          ["budget","bá-yet","presupuesto"],
+          ["delay","di-léi","retraso"],
+          ["flight","flait","vuelo"],
+          ["fare","fer","tarifa"],
+          ["likely","láik-li","probable"],
+          ["outcome","áut-kam","resultado"],
+          ["catch","kach","alcanzar"]
+        ],
           ["trade-off","tréid-of","compensación"],
           ["backup","bá-kap","respaldo"]
         ],
@@ -478,8 +578,18 @@ const LEVELS = [
         readingEs: "De tí-kets uer bukt on-láin. Klá-ra sed shi uud a-ráiv ér-li, and shi tould as de nius.",
         readingTr: "Los boletos se reservaron en línea. Clara dijo que llegaría temprano y nos contó la noticia.",
         tip: "En Reported Speech, 'say' no lleva objeto directo; 'tell' sí requiere a quién se habla (told me).",
-        vocab: [
+        vocab: [,
           ["announce","a-náuns","anunciar"],
+          ["update","ap-déit","actualización"],
+          ["notice","nóu-tis","aviso"],
+          ["contract","kón-trakt","contrato"],
+          ["delivery","di-lí-ve-ri","entrega"],
+          ["publish","pá-blish","publicar"],
+          ["attend","a-ténd","asistir"],
+          ["bridge","brich","puente"],
+          ["build","bild","construir"],
+          ["repair","ri-pér","reparar"]
+        ],
           ["update","ap-déit","actualización"],
           ["notice","nóu-tis","aviso"]
         ],
@@ -523,8 +633,18 @@ const LEVELS = [
         readingEs: "Iu más-nt sher yor pás-uord, bat iu dont jav tu print de tí-ket. Iu ó-tu a-ráiv ér-li.",
         readingTr: "No debes compartir tu contraseña, pero no tienes que imprimir el boleto. Deberías llegar temprano.",
         tip: "La trampa clásica de B1 es confundir 'don't have to' (opcional) con 'mustn't' (prohibición).",
-        vocab: [
+        vocab: [,
           ["mandatory","mán-da-to-ri","obligatorio"],
+          ["policy","pó-li-si","política"],
+          ["compliance","kom-plái-ans","cumplimiento"],
+          ["optional","óp-sho-nal","opcional"],
+          ["badge","bach","credencial / gafete"],
+          ["guideline","gáid-lain","directriz"],
+          ["password","pás-uord","contraseña"],
+          ["permit","per-mít","permitir"],
+          ["advice","ad-váis","consejo"],
+          ["staff","staf","personal"]
+        ],
           ["policy","pó-li-si","política"],
           ["compliance","kom-plái-ans","cumplimiento"]
         ],
@@ -575,8 +695,18 @@ const LEVELS = [
         readingEs: "If ai jad ri-váizd ér-li-er, ai uud jav felt kál-mer. Jad ai téi-ken dat kors, ai uud bi flú-ent tu-déi.",
         readingTr: "Si hubiera repasado antes, me habría sentido más tranquilo. De haber tomado ese curso, hoy sería fluido.",
         tip: "En condicionales mixtos de pasado a presente, la condición es 'had + V3' y el resultado actual es 'would + infinitivo'.",
-        vocab: [
-          ["regret","ri-grét","lamentar / arrepentirse"],
+        vocab: [,
+          ["regret","ri-grét","lamentar"],
+          ["retrospect","ré-trou-spekt","retrospectiva"],
+          ["fallout","fól-aut","repercusión"],
+          ["workshop","uérk-shop","taller"],
+          ["consequence","kón-si-kuens","consecuencia"],
+          ["preparedness","pri-pé-red-nes","preparación"],
+          ["warning","uór-ning","advertencia"],
+          ["effort","é-fort","esfuerzo"],
+          ["term","term","periodo / término"],
+          ["heed","jid","hacer caso a"]
+        ],
           ["retrospect","ré-trou-spekt","retrospectiva"],
           ["fallout","fól-aut","repercusión"]
         ],
@@ -620,8 +750,18 @@ const LEVELS = [
         readingEs: "De laits ar áut; év-ri-uan mast jav left. Ji kant jav for-gó-ten de kis—ji iúst dem ten mí-nits a-góu.",
         readingTr: "Las luces están apagadas; todos deben haberse ido. No puede haber olvidado las llaves: las usó hace diez minutos.",
         tip: "Para deducción negativa segura en el pasado usa 'can't have + V3' (nunca 'mustn't have + V3').",
-        vocab: [
+        vocab: [,
           ["deduction","di-dák-shon","deducción"],
+          ["alibi","á-li-bai","coartada"],
+          ["discrepancy","dis-kré-pan-si","discrepancia"],
+          ["evidence","é-vi-dens","evidencia"],
+          ["conclusive","kon-klú-siv","concluyente"],
+          ["failure","féi-liur","fallo"],
+          ["platform","plát-form","andén / plataforma"],
+          ["doubt","dáut","duda"],
+          ["tamper","tám-per","alterar"],
+          ["misunderstand","mis-an-der-stánd","malinterpretar"]
+        ],
           ["alibi","á-li-bai","coartada"],
           ["discrepancy","dis-kré-pan-si","discrepancia"]
         ],
@@ -665,8 +805,18 @@ const LEVELS = [
         readingEs: "Ai stopt drín-king sóu-da last yir, and ai stopt tu bai uó-ter. Ri-mém-ber tu lok de dor, yast as iu ri-mém-ber ló-king it.",
         readingTr: "Dejé de tomar refresco el año pasado y me detuve a comprar agua. Recuerda cerrar la puerta, tal como recuerdas haberla cerrado.",
         tip: "Con 'try + -ing' experimentas un método; con 'try + to + infinitive' haces un esfuerzo difícil.",
-        vocab: [
-          ["attempt","a-témpt","intentar / intento"],
+        vocab: [,
+          ["attempt","a-témpt","intento"],
+          ["hesitate","jé-si-teit","dudar"],
+          ["persist","per-síst","persistir"],
+          ["rubric","rú-brik","rúbrica"],
+          ["determination","di-ter-mi-néi-shon","determinación"],
+          ["assumption","a-sámp-shon","suposición"],
+          ["lag","lag","retrasarse"],
+          ["restart","ri-stárt","reiniciar"],
+          ["double-check","dá-bol-chek","verificar dos veces"],
+          ["attach","a-tách","adjuntar"]
+        ],
           ["hesitate","jé-si-teit","dudar"],
           ["persist","per-síst","persistir"]
         ],
@@ -710,8 +860,18 @@ const LEVELS = [
         readingEs: "Uér-as ri-móut uérk seivs ko-miú-ting taim, ó-fis deis bust ko-la-bo-réi-shon. Né-ver-de-les, jái-brid mó-dels ri-méin pó-piu-lar.",
         readingTr: "Mientras que el trabajo remoto ahorra tiempo de traslado, los días de oficina impulsan la colaboración. Sin embargo, los modelos híbridos siguen siendo populares.",
         tip: "En Word Formation B2, identifica primero la categoría gramatical del hueco (adjetivo, adverbio, sustantivo negativo).",
-        vocab: [
+        vocab: [,
           ["whereas","uér-as","mientras que"],
+          ["caveat","ká-vi-at","advertencia"],
+          ["nuance","niú-ans","matiz"],
+          ["nevertheless","né-ver-de-les","sin embargo"],
+          ["despite","dis-páit","a pesar de"],
+          ["reliable","ri-lái-a-bol","confiable"],
+          ["misleading","mis-lí-ding","engañoso"],
+          ["shortage","shór-tich","escasez"],
+          ["contrast","kón-trast","contraste"],
+          ["accuracy","á-kiu-ra-si","precisión"]
+        ],
           ["caveat","ká-vi-at","advertencia"],
           ["nuance","niú-ans","matiz"]
         ],
@@ -762,8 +922,18 @@ const LEVELS = [
         readingEs: "Not óun-li did de stá-di klá-ri-fai de trend, bat it ól-sou chá-lenjd a-sámp-shons. Járd-li jad ui bi-gán uen di a-lárm rang.",
         readingTr: "No solo el estudio aclaró la tendencia, sino que también cuestionó suposiciones. Apenas habíamos comenzado cuando sonó la alarma.",
         tip: "En Present/Past Simple sin auxiliar explícito, al invertir debes insertar 'do/does/did' (Rarely do we see...).",
-        vocab: [
+        vocab: [,
           ["seldom","sél-dom","pocas veces"],
+          ["premise","pré-mis","premisa"],
+          ["refute","ri-fiút","refutar"],
+          ["scrutiny","skrú-ti-ni","escrutinio"],
+          ["devoid","di-vóid","carente de"],
+          ["thorough","zé-rou","minucioso"],
+          ["trend","trend","tendencia"],
+          ["committee","ko-mí-ti","comité"],
+          ["barely","bér-li","apenas"],
+          ["verify","vé-ri-fai","verificar"]
+        ],
           ["premise","pré-mis","premisa"],
           ["refute","ri-fiút","refutar"]
         ],
@@ -807,8 +977,18 @@ const LEVELS = [
         readingEs: "Uat má-ters moust is kon-sís-ten-si. It uós Dá-niel ju pro-póuzd de ri-váizd táim-lain diú-ring de brí-fing.",
         readingTr: "Lo que más importa es la constancia. Fue Daniel quien propuso el cronograma revisado durante la sesión informativa.",
         tip: "Usa 'cleft sentences' para enfocar un argumento en Writing Part 1/2 o Speaking Part 3 sin repetir adjetivos.",
-        vocab: [
+        vocab: [,
           ["consistency","kon-sís-ten-si","constancia"],
+          ["emphasis","ém-fa-sis","énfasis"],
+          ["takeaway","téi-k-a-uei","conclusión clave"],
+          ["pivotal","pí-vo-tal","clave / fundamental"],
+          ["solely","sóul-li","únicamente"],
+          ["briefing","brí-fing","sesión informativa"],
+          ["adoption","a-dóp-shon","adopción"],
+          ["clarity","klá-ri-ti","claridad"],
+          ["funding","fán-ding","financiamiento"],
+          ["coherence","kou-jí-rens","coherencia"]
+        ],
           ["emphasis","ém-fa-sis","énfasis"],
           ["takeaway","téi-k-a-uei","conclusión clave"]
         ],
@@ -852,8 +1032,18 @@ const LEVELS = [
         readingEs: "Já-ving ri-viúd di é-vi-dens, de pá-nel re-ko-mén-ded dat de draft bi ri-váizd. Féi-sing tait déd-lains, dei pri-ó-ri-taizd kor tasks.",
         readingTr: "Habiendo revisado la evidencia, el panel recomendó que el borrador fuera revisado. Enfrentando plazos ajustados, priorizaron las tareas centrales.",
         tip: "En cláusulas de participio, el sujeto implícito DEBE coincidir con el sujeto de la oración principal para evitar 'dangling participles'.",
-        vocab: [
+        vocab: [,
           ["panel","pá-nel","panel / comité"],
+          ["consensus","kon-sén-sas","consenso"],
+          ["ratify","rá-ti-fai","ratificar"],
+          ["unanimous","iu-ná-ni-mas","unánime"],
+          ["compelling","kom-pé-ling","convincente"],
+          ["amend","a-ménd","enmendar"],
+          ["audit","ó-dit","auditar"],
+          ["imperative","im-pé-ra-tiv","imperativo"],
+          ["applicant","á-pli-kant","solicitante"],
+          ["urgency","ér-yen-si","urgencia"]
+        ],
           ["consensus","kon-sén-sas","consenso"],
           ["ratify","rá-ti-fai","ratificar"]
         ],
@@ -897,8 +1087,18 @@ const LEVELS = [
         readingEs: "Ui ka-nót put ap uiz ri-ké-ring áu-ta-yes, so ui mast kam ap uiz a ri-zí-lient plan dat livs ap tu eks-pek-téi-shons.",
         readingTr: "No podemos tolerar interrupciones recurrentes, así que debemos idear un plan resiliente que esté a la altura de las expectativas.",
         tip: "En C1, combinar verbos precisos con colocaciones habituales ('draw a conclusion', 'raise awareness') sube mucho tu puntuación.",
-        vocab: [
+        vocab: [,
           ["put up with","put ap uiz","tolerar"],
+          ["bottleneck","bó-tol-nek","cuello de botella"],
+          ["benchmark","bénch-mark","referente"],
+          ["stringent","strín-yent","estricto / riguroso"],
+          ["resilient","ri-zí-lient","resiliente"],
+          ["outage","áu-tich","interrupción"],
+          ["protocol","próu-to-kol","protocolo"],
+          ["workaround","uérk-a-raund","solución alternativa"],
+          ["awareness","a-uér-nes","conciencia"],
+          ["conclusion","kon-klú-zhon","conclusión"]
+        ],
           ["bottleneck","bó-tol-nek","cuello de botella"],
           ["benchmark","bénch-mark","referente"]
         ],
