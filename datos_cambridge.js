@@ -26,9 +26,6 @@ const LEVELS = [
           ["commute","ko-miút","traslado"],
           ["always","ól-ueis","siempre"]
         ],
-          ["afternoon","af-ter-nún","tarde"],
-          ["evening","ív-ning","noche"]
-        ],
         sceneLines: [
           { sp:"oliver", en:"What time do you usually wake up on weekdays?", es:"Uat taim du iu iú-shua-li ueik ap on uík-deis?", tr:"¿A qué hora te despiertas normalmente entre semana?" },
           { sp:"mia", en:"I always wake up at seven and make coffee.", es:"Ai ól-ueis ueik ap at sé-ven and meik kó-fi.", tr:"Siempre me despierto a las siete y preparo café." },
@@ -80,9 +77,6 @@ const LEVELS = [
           ["quiet","kuái-et","tranquilo / silencioso"],
           ["busy","bí-zi","ocupado"],
           ["today","tu-déi","hoy"]
-        ],
-          ["screen","skrin","pantalla"],
-          ["draft","draft","borrador"]
         ],
         sceneLines: [
           { sp:"mia", en:"Hi Oliver, are you busy right now?", es:"Jai Ó-li-ver, ar iu bí-zi rait náu?", tr:"Hola Oliver, ¿estás ocupado ahora mismo?" },
@@ -136,9 +130,6 @@ const LEVELS = [
           ["chair","cher","silla"],
           ["table","téi-bol","mesa"]
         ],
-          ["cup","kap","taza"],
-          ["plate","pleit","plato"]
-        ],
         sceneLines: [
           { sp:"oliver", en:"Is there any coffee left in the kitchen?", es:"Is der é-ni kó-fi left in de kí-chen?", tr:"¿Queda algo de café en la cocina?" },
           { sp:"mia", en:"Yes, there is a little, and there are some biscuits too.", es:"Yes, der is a lí-tol, and der ar sam bís-kits tu.", tr:"Sí, hay un poco y también hay unas galletas." },
@@ -190,9 +181,6 @@ const LEVELS = [
           ["friendly","frénd-li","amable"],
           ["travel","trá-vel","viajar"],
           ["arrive","a-ráiv","llegar"]
-        ],
-          ["station","stéi-shon","estación"],
-          ["seat","sit","asiento"]
         ],
         sceneLines: [
           { sp:"mia", en:"Can we take the metro to the centre?", es:"Kan ui teik de mé-trou tu de sén-ter?", tr:"¿Podemos tomar el metro al centro?" },
@@ -253,9 +241,6 @@ const LEVELS = [
           ["photo","fóu-tou","foto"],
           ["pack","pak","empacar"]
         ],
-          ["hotel","jou-tél","hotel"],
-          ["luggage","lá-guich","equipaje"]
-        ],
         sceneLines: [
           { sp:"mia", en:"Did you pack your suitcase last night?", es:"Did iu pak yor sút-keis last nait?", tr:"¿Empacaste tu maleta anoche?" },
           { sp:"oliver", en:"Yes, and I bought the return tickets online.", es:"Yes, and ai bot de ri-térn tí-kets on-láin.", tr:"Sí, y compré los boletos de regreso en línea." },
@@ -307,9 +292,6 @@ const LEVELS = [
           ["dinner","dí-ner","cena"],
           ["walk","uok","caminar"],
           ["save","seiv","guardar / ahorrar"]
-        ],
-          ["storm","storm","tormenta"],
-          ["signal","síg-nal","señal"]
         ],
         sceneLines: [
           { sp:"oliver", en:"What were you doing when the power went out?", es:"Uat uer iu dú-ing uen de páu-er uent áut?", tr:"¿Qué estabas haciendo cuando se fue la luz?" },
@@ -363,9 +345,6 @@ const LEVELS = [
           ["order","ór-der","pedir / orden"],
           ["best","best","el mejor"]
         ],
-          ["menu","mé-niu","menú"],
-          ["table","téi-bol","mesa"]
-        ],
         sceneLines: [
           { sp:"mia", en:"This is definitely the best coffee shop nearby.", es:"Dis is dé-fi-nit-li de best kó-fi shop nír-bai.", tr:"Esta es definitivamente la mejor cafetería cercana." },
           { sp:"oliver", en:"And it is not as crowded as the place on the main street.", es:"And it is not as kráu-ded as de pleis on de mein strit.", tr:"Y no está tan llena como el lugar de la calle principal." },
@@ -417,9 +396,6 @@ const LEVELS = [
           ["check","chek","revisar"],
           ["send","send","enviar"],
           ["maybe","méi-bi","quizá"]
-        ],
-          ["alarm","a-lárm","alarma"],
-          ["forecast","fór-kast","pronóstico"]
         ],
         sceneLines: [
           { sp:"oliver", en:"You look tired; you should get some rest tonight.", es:"Iu luk táierd; iu shud guet sam rest tu-náit.", tr:"Te ves cansado; deberías descansar un poco esta noche." },
@@ -480,9 +456,6 @@ const LEVELS = [
           ["yet","yet","todavía / ya"],
           ["twice","tuáis","dos veces"]
         ],
-          ["feedback","fíd-bak","retroalimentación"],
-          ["milestone","máil-stoun","hito"]
-        ],
         sceneLines: [
           { sp:"oliver", en:"Have you submitted the draft yet?", es:"Jav iu sab-mí-ted de draft yet?", tr:"¿Ya enviaste el borrador?" },
           { sp:"mia", en:"Yes, I sent it ten minutes ago.", es:"Yes, ai sent it ten mí-nits a-góu.", tr:"Sí, lo envié hace diez minutos." },
@@ -534,9 +507,6 @@ const LEVELS = [
           ["likely","láik-li","probable"],
           ["outcome","áut-kam","resultado"],
           ["catch","kach","alcanzar"]
-        ],
-          ["trade-off","tréid-of","compensación"],
-          ["backup","bá-kap","respaldo"]
         ],
         sceneLines: [
           { sp:"mia", en:"If we leave now, we will catch the six o'clock train.", es:"If ui liv náu, ui uil kach de siks o-klók trein.", tr:"Si salimos ahora, alcanzaremos el tren de las seis." },
@@ -590,9 +560,6 @@ const LEVELS = [
           ["build","bild","construir"],
           ["repair","ri-pér","reparar"]
         ],
-          ["update","ap-déit","actualización"],
-          ["notice","nóu-tis","aviso"]
-        ],
         sceneLines: [
           { sp:"oliver", en:"The results were published this morning.", es:"De ri-zálts uer pá-blisht dis mór-ning.", tr:"Los resultados se publicaron esta mañana." },
           { sp:"mia", en:"Did Leo say if he was joining?", es:"Did Lí-ou sei if ji uós yói-ning?", tr:"¿Leo dijo si se iba a unir?" },
@@ -644,9 +611,6 @@ const LEVELS = [
           ["permit","per-mít","permitir"],
           ["advice","ad-váis","consejo"],
           ["staff","staf","personal"]
-        ],
-          ["policy","pó-li-si","política"],
-          ["compliance","kom-plái-ans","cumplimiento"]
         ],
         sceneLines: [
           { sp:"mia", en:"Do we have to bring our own laptops?", es:"Du ui jav tu bring áu-er óun láp-tops?", tr:"¿Tenemos que traer nuestras propias laptops?" },
@@ -707,9 +671,6 @@ const LEVELS = [
           ["term","term","periodo / término"],
           ["heed","jid","hacer caso a"]
         ],
-          ["retrospect","ré-trou-spekt","retrospectiva"],
-          ["fallout","fól-aut","repercusión"]
-        ],
         sceneLines: [
           { sp:"oliver", en:"If we had booked sooner, we would have saved thirty percent.", es:"If ui jad bukt sú-ner, ui uud jav seivd sér-ti per-sént.", tr:"Si hubiéramos reservado antes, habríamos ahorrado un treinta por ciento." },
           { sp:"mia", en:"Had I known about the workshop, I would have attended.", es:"Jad ai nóun a-báut de uérk-shop, ai uud jav a-tén-ded.", tr:"De haber sabido del taller, habría asistido." },
@@ -761,9 +722,6 @@ const LEVELS = [
           ["doubt","dáut","duda"],
           ["tamper","tám-per","alterar"],
           ["misunderstand","mis-an-der-stánd","malinterpretar"]
-        ],
-          ["alibi","á-li-bai","coartada"],
-          ["discrepancy","dis-kré-pan-si","discrepancia"]
         ],
         sceneLines: [
           { sp:"mia", en:"The train is twenty minutes late; it must have broken down.", es:"De trein is tuén-ti mí-nits leit; it mast jav bróu-ken dáun.", tr:"El tren lleva veinte minutos de retraso; debe haberse averiado." },
@@ -817,9 +775,6 @@ const LEVELS = [
           ["double-check","dá-bol-chek","verificar dos veces"],
           ["attach","a-tách","adjuntar"]
         ],
-          ["hesitate","jé-si-teit","dudar"],
-          ["persist","per-síst","persistir"]
-        ],
         sceneLines: [
           { sp:"oliver", en:"Did you remember to attach the rubric?", es:"Did iu ri-mém-ber tu a-tách de rú-brik?", tr:"¿Recordaste adjuntar la rúbrica?" },
           { sp:"mia", en:"Yes! I also remember double-checking the word count.", es:"Yes! Ai ól-sou ri-mém-ber dá-bol-ché-king de uérd káunt.", tr:"¡Sí! También recuerdo haber revisado dos veces el conteo de palabras." },
@@ -871,9 +826,6 @@ const LEVELS = [
           ["shortage","shór-tich","escasez"],
           ["contrast","kón-trast","contraste"],
           ["accuracy","á-kiu-ra-si","precisión"]
-        ],
-          ["caveat","ká-vi-at","advertencia"],
-          ["nuance","niú-ans","matiz"]
         ],
         sceneLines: [
           { sp:"mia", en:"Whereas the first draft was clear, the conclusion lacked evidence.", es:"Uér-as de ferst draft uós klir, de kon-klú-zhon lakt é-vi-dens.", tr:"Mientras que el primer borrador era claro, la conclusión carecía de evidencia." },
@@ -934,9 +886,6 @@ const LEVELS = [
           ["barely","bér-li","apenas"],
           ["verify","vé-ri-fai","verificar"]
         ],
-          ["premise","pré-mis","premisa"],
-          ["refute","ri-fiút","refutar"]
-        ],
         sceneLines: [
           { sp:"oliver", en:"Rarely have I encountered such a thorough analysis.", es:"Rér-li jav ai en-káun-terd sach a zé-rou a-ná-li-sis.", tr:"Raramente me he topado con un análisis tan minucioso." },
           { sp:"mia", en:"Not only did they verify the data, but they also published the code.", es:"Not óun-li did dei vé-ri-fai de déi-ta, bat dei ól-sou pá-blisht de kóud.", tr:"No solo verificaron los datos, sino que también publicaron el código." },
@@ -988,9 +937,6 @@ const LEVELS = [
           ["clarity","klá-ri-ti","claridad"],
           ["funding","fán-ding","financiamiento"],
           ["coherence","kou-jí-rens","coherencia"]
-        ],
-          ["emphasis","ém-fa-sis","énfasis"],
-          ["takeaway","téi-k-a-uei","conclusión clave"]
         ],
         sceneLines: [
           { sp:"mia", en:"What surprised me most was the speed of adoption.", es:"Uat ser-práizd mi moust uós de spid of a-dóp-shon.", tr:"Lo que más me sorprendió fue la rapidez de adopción." },
@@ -1044,9 +990,6 @@ const LEVELS = [
           ["applicant","á-pli-kant","solicitante"],
           ["urgency","ér-yen-si","urgencia"]
         ],
-          ["consensus","kon-sén-sas","consenso"],
-          ["ratify","rá-ti-fai","ratificar"]
-        ],
         sceneLines: [
           { sp:"oliver", en:"Having audited the accounts, the board insisted that the report be amended.", es:"Já-ving ó-di-ted di a-káunts, de bord in-sís-ted dat de ri-pórt bi a-mén-ded.", tr:"Habiendo auditado las cuentas, la junta insistió en que el informe fuera enmendado." },
           { sp:"mia", en:"It is imperative that every applicant submit proof on time.", es:"It is im-pé-ra-tiv dat év-ri á-pli-kant sab-mít pruf on taim.", tr:"Es imperativo que cada solicitante entregue prueba a tiempo." },
@@ -1098,9 +1041,6 @@ const LEVELS = [
           ["workaround","uérk-a-raund","solución alternativa"],
           ["awareness","a-uér-nes","conciencia"],
           ["conclusion","kon-klú-zhon","conclusión"]
-        ],
-          ["bottleneck","bó-tol-nek","cuello de botella"],
-          ["benchmark","bénch-mark","referente"]
         ],
         sceneLines: [
           { sp:"mia", en:"The new protocol poses a real challenge, yet we can come up with a fix.", es:"De niu próu-to-kol póu-ses a rial chá-lench, yet ui kan kam ap uiz a fiks.", tr:"El nuevo protocolo representa un reto real, pero podemos idear una solución." },
