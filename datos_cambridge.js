@@ -16,13 +16,8 @@ const LEVELS = [
         tip: "En tercera persona singular (he/she/it) siempre agrega '-s' o '-es' al verbo en afirmativo.",
         vocab: [
           ["routine","ru-tín","rutina"],
-          ["usually","iú-shua-li","usualmente"],
-          ["early","ér-li","temprano"],
-          ["schedule","ské-diul","horario"],
-          ["habit","já-bit","hábito"],
-          ["commute","ko-miút","trasladarse"],
-          ["always","ól-ueis","siempre"],
-          ["weekend","uík-end","fin de semana"]
+          ["afternoon","af-ter-nún","tarde"],
+          ["evening","ív-ning","noche"]
         ],
         sceneLines: [
           { sp:"oliver", en:"What time do you usually wake up on weekdays?", es:"Uat taim du iu iú-shua-li ueik ap on uík-deis?", tr:"¿A qué hora te despiertas normalmente entre semana?" },
@@ -66,13 +61,8 @@ const LEVELS = [
         tip: "Usa Presente Continuo para lo que ocurre AHORA ('now', 'at the moment', 'look!'), no para hábitos permanentes.",
         vocab: [
           ["moment","móu-ment","momento"],
-          ["prepare","pri-pér","preparar"],
-          ["listen","lí-sen","escuchar"],
-          ["typing","tái-ping","escribiendo en teclado"],
-          ["meeting","mí-ting","reunión"],
-          ["busy","bí-zi","ocupado"],
-          ["quiet","kuái-et","silencioso / tranquilo"],
-          ["note","nóut","nota / apunte"]
+          ["screen","skrin","pantalla"],
+          ["draft","draft","borrador"]
         ],
         sceneLines: [
           { sp:"mia", en:"Hi Oliver, are you busy right now?", es:"Jai Ó-li-ver, ar iu bí-zi rait náu?", tr:"Hola Oliver, ¿estás ocupado ahora mismo?" },
@@ -116,13 +106,8 @@ const LEVELS = [
         tip: "Sustantivos como 'water', 'information', 'money' y 'advice' son incontables en inglés (siempre en singular).",
         vocab: [
           ["fridge","frich","refrigerador"],
-          ["sugar","shú-gar","azúcar"],
-          ["bottle","bó-tol","botella"],
-          ["slice","sláis","rebanada"],
-          ["plenty","plén-ti","bastante / mucho"],
-          ["empty","émp-ti","vacío"],
-          ["bread","bred","pan"],
-          ["cheese","chis","queso"]
+          ["cup","kap","taza"],
+          ["plate","pleit","plato"]
         ],
         sceneLines: [
           { sp:"oliver", en:"Is there any coffee left in the kitchen?", es:"Is der é-ni kó-fi left in de kí-chen?", tr:"¿Queda algo de café en la cocina?" },
@@ -166,13 +151,8 @@ const LEVELS = [
         tip: "Nunca uses 'more' junto con '-er' (es 'faster', NO 'more faster').",
         vocab: [
           ["faster","fás-ter","más rápido"],
-          ["cheaper","chí-per","más barato"],
-          ["comfortable","kóm-for-ta-bol","cómodo"],
-          ["noisy","nói-zi","ruidoso"],
-          ["friendly","frénd-li","amable"],
-          ["heavy","jé-vi","pesado"],
-          ["nearby","nír-bai","cercano"],
-          ["ticket","tí-ket","boleto"]
+          ["station","stéi-shon","estación"],
+          ["seat","sit","asiento"]
         ],
         sceneLines: [
           { sp:"mia", en:"Can we take the metro to the centre?", es:"Kan ui teik de mé-trou tu de sén-ter?", tr:"¿Podemos tomar el metro al centro?" },
@@ -223,13 +203,8 @@ const LEVELS = [
         tip: "Después de 'didn't' o 'Did', el verbo regresa siempre a su forma base ('didn't go', NO 'didn't went').",
         vocab: [
           ["journey","yér-ni","viaje"],
-          ["ticket","tí-ket","boleto"],
-          ["arrive","a-ráiv","llegar"],
-          ["pack","pak","empacar"],
-          ["stay","stei","quedarse"],
-          ["return","ri-térn","regresar"],
-          ["sightseeing","sáit-si-ing","turismo / visitar lugares"],
-          ["suitcase","sút-keis","maleta"]
+          ["hotel","jou-tél","hotel"],
+          ["luggage","lá-guich","equipaje"]
         ],
         sceneLines: [
           { sp:"mia", en:"Did you pack your suitcase last night?", es:"Did iu pak yor sút-keis last nait?", tr:"¿Empacaste tu maleta anoche?" },
@@ -273,13 +248,8 @@ const LEVELS = [
         tip: "Usa 'while' antes de la acción larga (was/were + -ing) y 'when' antes del evento corto en pasado simple.",
         vocab: [
           ["suddenly","sá-den-li","de repente"],
-          ["interrupt","in-te-rápt","interrumpir"],
-          ["happen","já-pen","suceder / pasar"],
-          ["umbrella","am-bré-la","paraguas"],
-          ["drop","drop","dejar caer"],
-          ["cross","kros","cruzar"],
-          ["hurry","já-ri","apresurarse"],
-          ["loud","láud","fuerte / ruidoso"]
+          ["storm","storm","tormenta"],
+          ["signal","síg-nal","señal"]
         ],
         sceneLines: [
           { sp:"oliver", en:"What were you doing when the power went out?", es:"Uat uer iu dú-ing uen de páu-er uent áut?", tr:"¿Qué estabas haciendo cuando se fue la luz?" },
@@ -323,13 +293,8 @@ const LEVELS = [
         tip: "No olvides usar siempre 'the' antes de un superlativo ('the best', 'the biggest', 'the most useful').",
         vocab: [
           ["neighbourhood","néi-bor-jud","vecindario"],
-          ["expensive","iks-pén-siv","caro"],
-          ["service","sér-vis","servicio"],
-          ["crowded","kráu-ded","lleno / concurrido"],
-          ["popular","pó-piu-lar","popular"],
-          ["worst","uerst","el peor"],
-          ["best","best","el mejor"],
-          ["modern","mó-dern","moderno"]
+          ["menu","mé-niu","menú"],
+          ["table","téi-bol","mesa"]
         ],
         sceneLines: [
           { sp:"mia", en:"This is definitely the best coffee shop nearby.", es:"Dis is dé-fi-nit-li de best kó-fi shop nír-bai.", tr:"Esta es definitivamente la mejor cafetería cercana." },
@@ -373,13 +338,8 @@ const LEVELS = [
         tip: "Después de 'should', 'might' y 'will', el verbo va siempre en forma base sin 'to' ni '-s'.",
         vocab: [
           ["jacket","yá-ket","chamarra"],
-          ["weather","ué-der","clima"],
-          ["form","form","formulario"],
-          ["early","ér-li","temprano"],
-          ["forgot","for-gót","olvidó"],
-          ["check","chek","revisar"],
-          ["maybe","méi-bi","tal vez"],
-          ["rest","rest","descansar"]
+          ["alarm","a-lárm","alarma"],
+          ["forecast","fór-kast","pronóstico"]
         ],
         sceneLines: [
           { sp:"oliver", en:"You look tired; you should get some rest tonight.", es:"Iu luk táierd; iu shud guet sam rest tu-náit.", tr:"Te ves cansado; deberías descansar un poco esta noche." },
@@ -430,13 +390,8 @@ const LEVELS = [
         tip: "Usa 'for' con duración (three years) y 'since' con punto de inicio (2024, Monday).",
         vocab: [
           ["already","ol-ré-di","ya (afirmativo)"],
-          ["yet","yet","aún / todavía (neg./preg.)"],
-          ["since","sins","desde"],
-          ["lately","léit-li","últimamente"],
-          ["achieve","a-chív","lograr"],
-          ["attend","a-ténd","asistir a"],
-          ["deadline","déd-lain","fecha límite"],
-          ["improve","im-prúv","mejorar"]
+          ["feedback","fíd-bak","retroalimentación"],
+          ["milestone","máil-stoun","hito"]
         ],
         sceneLines: [
           { sp:"oliver", en:"Have you submitted the draft yet?", es:"Jav iu sab-mí-ted de draft yet?", tr:"¿Ya enviaste el borrador?" },
@@ -480,13 +435,8 @@ const LEVELS = [
         tip: "En el 2do condicional usa 'If I were...' en contextos formales o de examen Cambridge.",
         vocab: [
           ["unless","an-lés","a menos que"],
-          ["likely","láik-li","probable"],
-          ["afford","a-fórd","permitirse (económico)"],
-          ["risk","risk","riesgo / arriesgar"],
-          ["option","óp-shon","opción"],
-          ["rely","ri-lái","depender / confiar"],
-          ["outcome","áut-kam","resultado"],
-          ["manage","má-nich","lograr / gestionar"]
+          ["trade-off","tréid-of","compensación"],
+          ["backup","bá-kap","respaldo"]
         ],
         sceneLines: [
           { sp:"mia", en:"If we leave now, we will catch the six o'clock train.", es:"If ui liv náu, ui uil kach de siks o-klók trein.", tr:"Si salimos ahora, alcanzaremos el tren de las seis." },
@@ -530,13 +480,8 @@ const LEVELS = [
         tip: "En Reported Speech, 'say' no lleva objeto directo; 'tell' sí requiere a quién se habla (told me).",
         vocab: [
           ["announce","a-náuns","anunciar"],
-          ["deliver","di-lí-ver","entregar"],
-          ["mention","mén-shon","mencionar"],
-          ["inform","in-fórm","informar"],
-          ["publish","pá-blish","publicar"],
-          ["repair","ri-pér","reparar"],
-          ["claim","kleim","afirmar / sostener"],
-          ["notify","nóu-ti-fai","notificar"]
+          ["update","ap-déit","actualización"],
+          ["notice","nóu-tis","aviso"]
         ],
         sceneLines: [
           { sp:"oliver", en:"The results were published this morning.", es:"De ri-zálts uer pá-blisht dis mór-ning.", tr:"Los resultados se publicaron esta mañana." },
@@ -580,13 +525,8 @@ const LEVELS = [
         tip: "La trampa clásica de B1 es confundir 'don't have to' (opcional) con 'mustn't' (prohibición).",
         vocab: [
           ["mandatory","mán-da-to-ri","obligatorio"],
-          ["optional","óp-sho-nal","opcional"],
-          ["prohibit","pro-jí-bit","prohibir"],
-          ["permit","per-mít","permitir"],
-          ["advice","ad-váis","consejo (incontable)"],
-          ["compulsory","kom-pál-so-ri","compulsorio"],
-          ["exempt","ig-zémpt","exento"],
-          ["guideline","gáid-lain","directriz"]
+          ["policy","pó-li-si","política"],
+          ["compliance","kom-plái-ans","cumplimiento"]
         ],
         sceneLines: [
           { sp:"mia", en:"Do we have to bring our own laptops?", es:"Du ui jav tu bring áu-er óun láp-tops?", tr:"¿Tenemos que traer nuestras propias laptops?" },
@@ -637,13 +577,8 @@ const LEVELS = [
         tip: "En condicionales mixtos de pasado a presente, la condición es 'had + V3' y el resultado actual es 'would + infinitivo'.",
         vocab: [
           ["regret","ri-grét","lamentar / arrepentirse"],
-          ["hindsight","jáind-sait","retrospectiva"],
-          ["overlook","ou-ver-lúk","pasar por alto"],
-          ["consequence","kón-si-kuens","consecuencia"],
-          ["otherwise","á-der-uais","de lo contrario"],
-          ["prepare","pri-pér","preparar"],
-          ["opportunity","o-por-tiú-ni-ti","oportunidad"],
-          ["trigger","trí-guer","desencadenar"]
+          ["retrospect","ré-trou-spekt","retrospectiva"],
+          ["fallout","fól-aut","repercusión"]
         ],
         sceneLines: [
           { sp:"oliver", en:"If we had booked sooner, we would have saved thirty percent.", es:"If ui jad bukt sú-ner, ui uud jav seivd sér-ti per-sént.", tr:"Si hubiéramos reservado antes, habríamos ahorrado un treinta por ciento." },
@@ -687,13 +622,8 @@ const LEVELS = [
         tip: "Para deducción negativa segura en el pasado usa 'can't have + V3' (nunca 'mustn't have + V3').",
         vocab: [
           ["deduction","di-dák-shon","deducción"],
-          ["misplace","mis-pléis","extraviar"],
-          ["unlikely","an-láik-li","poco probable"],
-          ["evidence","é-vi-dens","evidencia"],
-          ["presumably","pri-zú-ma-bli","presumiblemente"],
-          ["overhear","ou-ver-yír","oír por casualidad"],
-          ["delay","di-léi","retraso"],
-          ["clue","klu","pista"]
+          ["alibi","á-li-bai","coartada"],
+          ["discrepancy","dis-kré-pan-si","discrepancia"]
         ],
         sceneLines: [
           { sp:"mia", en:"The train is twenty minutes late; it must have broken down.", es:"De trein is tuén-ti mí-nits leit; it mast jav bróu-ken dáun.", tr:"El tren lleva veinte minutos de retraso; debe haberse averiado." },
@@ -737,13 +667,8 @@ const LEVELS = [
         tip: "Con 'try + -ing' experimentas un método; con 'try + to + infinitive' haces un esfuerzo difícil.",
         vocab: [
           ["attempt","a-témpt","intentar / intento"],
-          ["remind","ri-máind","recordar a alguien"],
-          ["avoid","a-vóid","evitar"],
-          ["postpone","poust-póun","posponer"],
-          ["regret","ri-grét","lamentar"],
-          ["worth","uerz","que vale la pena"],
-          ["keen","kin","entusiasta / con ganas"],
-          ["resent","ri-sént","resentirse por"]
+          ["hesitate","jé-si-teit","dudar"],
+          ["persist","per-síst","persistir"]
         ],
         sceneLines: [
           { sp:"oliver", en:"Did you remember to attach the rubric?", es:"Did iu ri-mém-ber tu a-tách de rú-brik?", tr:"¿Recordaste adjuntar la rúbrica?" },
@@ -787,13 +712,8 @@ const LEVELS = [
         tip: "En Word Formation B2, identifica primero la categoría gramatical del hueco (adjetivo, adverbio, sustantivo negativo).",
         vocab: [
           ["whereas","uér-as","mientras que"],
-          ["nevertheless","né-ver-de-les","sin embargo"],
-          ["reliable","ri-lái-a-bol","confiable"],
-          ["unprecedented","an-pri-sí-den-ted","sin precedentes"],
-          ["shortage","shór-tich","escasez"],
-          ["broaden","bró-den","ampliar"],
-          ["misleading","mis-lí-ding","engañoso"],
-          ["drawback","dró-bak","inconveniente"]
+          ["caveat","ká-vi-at","advertencia"],
+          ["nuance","niú-ans","matiz"]
         ],
         sceneLines: [
           { sp:"mia", en:"Whereas the first draft was clear, the conclusion lacked evidence.", es:"Uér-as de ferst draft uós klir, de kon-klú-zhon lakt é-vi-dens.", tr:"Mientras que el primer borrador era claro, la conclusión carecía de evidencia." },
@@ -844,13 +764,8 @@ const LEVELS = [
         tip: "En Present/Past Simple sin auxiliar explícito, al invertir debes insertar 'do/does/did' (Rarely do we see...).",
         vocab: [
           ["seldom","sél-dom","pocas veces"],
-          ["hardly","járd-li","apenas / casi no"],
-          ["assumption","a-sámp-shon","suposición"],
-          ["scrutiny","skrú-ti-ni","escrutinio"],
-          ["warrant","uó-rant","justificar"],
-          ["underpin","an-der-pín","respaldar"],
-          ["stark","stark","marcado / tajante"],
-          ["devoid","di-vóid","carente de"]
+          ["premise","pré-mis","premisa"],
+          ["refute","ri-fiút","refutar"]
         ],
         sceneLines: [
           { sp:"oliver", en:"Rarely have I encountered such a thorough analysis.", es:"Rér-li jav ai en-káun-terd sach a zé-rou a-ná-li-sis.", tr:"Raramente me he topado con un análisis tan minucioso." },
@@ -894,13 +809,8 @@ const LEVELS = [
         tip: "Usa 'cleft sentences' para enfocar un argumento en Writing Part 1/2 o Speaking Part 3 sin repetir adjetivos.",
         vocab: [
           ["consistency","kon-sís-ten-si","constancia"],
-          ["briefing","brí-fing","sesión informativa"],
-          ["pivotal","pí-vo-tal","fundamental / clave"],
-          ["catalyst","ká-ta-list","catalizador"],
-          ["overarching","ou-ver-ár-ching","general / abarcador"],
-          ["highlight","jái-lait","destacar"],
-          ["solely","sóu-li","únicamente"],
-          ["impetus","ím-pe-tas","impulso"]
+          ["emphasis","ém-fa-sis","énfasis"],
+          ["takeaway","téi-k-a-uei","conclusión clave"]
         ],
         sceneLines: [
           { sp:"mia", en:"What surprised me most was the speed of adoption.", es:"Uat ser-práizd mi moust uós de spid of a-dóp-shon.", tr:"Lo que más me sorprendió fue la rapidez de adopción." },
@@ -944,13 +854,8 @@ const LEVELS = [
         tip: "En cláusulas de participio, el sujeto implícito DEBE coincidir con el sujeto de la oración principal para evitar 'dangling participles'.",
         vocab: [
           ["panel","pá-nel","panel / comité"],
-          ["mandate","mán-deit","exigir / mandato"],
-          ["stipulate","stí-piu-leit","estipular"],
-          ["prioritise","prai-ó-ri-taiz","priorizar"],
-          ["having","já-ving","habiendo"],
-          ["compelling","kom-pé-ling","convincente"],
-          ["unanimous","iu-ná-ni-mas","unánime"],
-          ["amend","a-ménd","enmendar"]
+          ["consensus","kon-sén-sas","consenso"],
+          ["ratify","rá-ti-fai","ratificar"]
         ],
         sceneLines: [
           { sp:"oliver", en:"Having audited the accounts, the board insisted that the report be amended.", es:"Já-ving ó-di-ted di a-káunts, de bord in-sís-ted dat de ri-pórt bi a-mén-ded.", tr:"Habiendo auditado las cuentas, la junta insistió en que el informe fuera enmendado." },
@@ -994,13 +899,8 @@ const LEVELS = [
         tip: "En C1, combinar verbos precisos con colocaciones habituales ('draw a conclusion', 'raise awareness') sube mucho tu puntuación.",
         vocab: [
           ["put up with","put ap uiz","tolerar"],
-          ["come up with","kam ap uiz","idear / proponer"],
-          ["cut down on","kat daun on","reducir"],
-          ["live up to","liv ap tu","estar a la altura de"],
-          ["pose a threat","póus a zret","representar una amenaza"],
-          ["draw a conclusion","dró a kon-klú-zhon","sacar una conclusión"],
-          ["raise awareness","réis a-uér-nes","generar conciencia"],
-          ["stringent","strín-yent","estricto / riguroso"]
+          ["bottleneck","bó-tol-nek","cuello de botella"],
+          ["benchmark","bénch-mark","referente"]
         ],
         sceneLines: [
           { sp:"mia", en:"The new protocol poses a real challenge, yet we can come up with a fix.", es:"De niu próu-to-kol póu-ses a rial chá-lench, yet ui kan kam ap uiz a fiks.", tr:"El nuevo protocolo representa un reto real, pero podemos idear una solución." },
