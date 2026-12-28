@@ -1,5 +1,419 @@
 const LEVELS = [
   {
+    id: "A1",
+    name: "A1 Starter",
+    core: true,
+    units: [
+      {
+        id: "A1-U1",
+        title: "U1: Presente Simple y Rutinas",
+        scene: "scene-cafe",
+        topics: "to be • rutinas • -s en 3ra persona • adverbios de frecuencia",
+        formula: "I/You/We/They + V | He/She/It + V-s | Pregunta: Do/Does + sujeto + V",
+        reading: "I usually wake up at seven, drink coffee in the morning, and start work at nine. Mia works from home on Mondays.",
+        readingEs: "Ai iú-shua-li ueik ap at sé-ven, drink kó-fi in de mór-ning, and start uérk at náin. Mí-a uérks from jóum on Mán-deis.",
+        readingTr: "Normalmente me despierto a las siete, tomo café por la mañana y empiezo a trabajar a las nueve. Mia trabaja desde casa los lunes.",
+        tip: "En tercera persona singular (he/she/it) siempre agrega '-s' o '-es' al verbo en afirmativo.",
+        vocab: [
+          ["routine","ru-tín","rutina"],
+          ["usually","iú-shua-li","usualmente"],
+          ["early","ér-li","temprano"],
+          ["schedule","ské-diul","horario"],
+          ["habit","já-bit","hábito"],
+          ["commute","ko-miút","trasladarse"],
+          ["always","ól-ueis","siempre"],
+          ["weekend","uík-end","fin de semana"]
+        ],
+        sceneLines: [
+          { sp:"oliver", en:"What time do you usually wake up on weekdays?", es:"Uat taim du iu iú-shua-li ueik ap on uík-deis?", tr:"¿A qué hora te despiertas normalmente entre semana?" },
+          { sp:"mia", en:"I always wake up at seven and make coffee.", es:"Ai ól-ueis ueik ap at sé-ven and meik kó-fi.", tr:"Siempre me despierto a las siete y preparo café." },
+          { sp:"oliver", en:"Do you commute to the office every day?", es:"Du iu ko-miút tu di ó-fis év-ri dei?", tr:"¿Te trasladas a la oficina todos los días?" },
+          { sp:"mia", en:"No, I work from home on Mondays and Fridays.", es:"Nou, ai uérk from jóum on Mán-deis and Frái-deis.", tr:"No, trabajo desde casa los lunes y viernes." },
+          { sp:"oliver", en:"That sounds like a very balanced schedule.", es:"Dat sáunds laik a vé-ri bá-lanst ské-diul.", tr:"Eso suena como un horario muy equilibrado." }
+        ],
+        writingPrompt: "Escribe 3 oraciones sobre tu rutina diaria usando 'always', 'usually' y un verbo en 3ra persona (he/she).",
+        speakingTarget: "I usually wake up at seven, and Mia works from home.",
+        speakingEs: "Ai iú-shua-li ueik ap at sé-ven, and Mí-a uérks from jóum.",
+        exam: {
+          mcq: [
+            { q: "Completa: 'He ___ tea every morning.'", opts: ["drink","drinks","drinking"], ans: 1, exp: "En presente simple, 3ra persona singular lleva '-s'." },
+            { q: "Pregunta correcta en presente simple:", opts: ["Do she live here?","Does she live here?","Does she lives here?"], ans: 1, exp: "Con 'he/she/it' se usa 'Does' y el verbo va en forma base." },
+            { q: "Posición correcta de 'usually':", opts: ["I drink usually coffee.","I usually drink coffee.","Usually I coffee drink."], ans: 1, exp: "El adverbio de frecuencia va antes del verbo principal." }
+          ],
+          openCloze: [
+            { text: "They ___ in Mexico City with their family.", ans: ["live"], exp: "Presente simple plural sin '-s'." },
+            { text: "___ you work on Saturdays?", ans: ["Do"], exp: "Auxiliar para preguntas con 'you'." }
+          ],
+          wordForm: [
+            { prompt: "She follows a healthy morning ___.", root: "HABITUAL", ans: ["habit"], exp: "Sustantivo singular: habit." },
+            { prompt: "My ___ starts at eight o'clock.", root: "ROUTINES", ans: ["routine"], exp: "Sustantivo singular: routine." }
+          ],
+          kwt: [
+            { orig: "Every morning I read the news.", key: "USUALLY", prefix: "I ", suffix: " the news.", ans: ["usually read"], exp: "Adverbio de frecuencia antes del verbo → 'usually read'." },
+            { orig: "My brother is always on time for work.", key: "NEVER", prefix: "My brother is ", suffix: " for work.", ans: ["never late"], exp: "'always on time' equivale a 'never late'." }
+          ]
+        }
+      },
+      {
+        id: "A1-U2",
+        title: "U2: Presente Continuo (Ahora Mismo)",
+        scene: "scene-office",
+        topics: "am/is/are + V-ing • acciones en progreso • contraste con rutinas",
+        formula: "Afirm.: sujeto + am/is/are + V-ing | Neg.: am not / isn't / aren't + V-ing",
+        reading: "Right now, I am reading an English article and Oliver is preparing the presentation. We are not watching TV at the moment.",
+        readingEs: "Rait náu, ai am rí-ding an Ín-glish ár-ti-kol and Ó-li-ver is pri-pé-ring de pre-sen-téi-shon. Ui ar not uó-ching ti-ví at de móu-ment.",
+        readingTr: "Ahora mismo estoy leyendo un artículo en inglés y Oliver está preparando la presentación. No estamos viendo televisión en este momento.",
+        tip: "Usa Presente Continuo para lo que ocurre AHORA ('now', 'at the moment', 'look!'), no para hábitos permanentes.",
+        vocab: [
+          ["moment","móu-ment","momento"],
+          ["prepare","pri-pér","preparar"],
+          ["listen","lí-sen","escuchar"],
+          ["typing","tái-ping","escribiendo en teclado"],
+          ["meeting","mí-ting","reunión"],
+          ["busy","bí-zi","ocupado"],
+          ["quiet","kuái-et","silencioso / tranquilo"],
+          ["note","nóut","nota / apunte"]
+        ],
+        sceneLines: [
+          { sp:"mia", en:"Hi Oliver, are you busy right now?", es:"Jai Ó-li-ver, ar iu bí-zi rait náu?", tr:"Hola Oliver, ¿estás ocupado ahora mismo?" },
+          { sp:"oliver", en:"Yes, I am finishing the slides for our meeting.", es:"Yes, ai am fí-ni-shing de sláids for áu-er mí-ting.", tr:"Sí, estoy terminando las diapositivas para nuestra reunión." },
+          { sp:"mia", en:"Okay, I am taking notes in the shared document.", es:"Ou-kéi, ai am téi-king nóuts in de sherd dó-kiu-ment.", tr:"De acuerdo, estoy tomando notas en el documento compartido." },
+          { sp:"oliver", en:"Listen! Someone is calling from reception.", es:"Lí-sen! Sám-uan is kó-ling from ri-sép-shon.", tr:"¡Escucha! Alguien está llamando desde recepción." },
+          { sp:"mia", en:"I am going to check it right away.", es:"Ai am góu-ing tu chek it rait a-uéi.", tr:"Voy a revisarlo de inmediato." }
+        ],
+        writingPrompt: "Describe 3 cosas que tú y otra persona están haciendo en este preciso momento.",
+        speakingTarget: "Right now I am studying English and listening carefully.",
+        speakingEs: "Rait náu ai am stá-di-ing Ín-glish and lí-se-ning kér-fu-li.",
+        exam: {
+          mcq: [
+            { q: "Acción en este instante: 'Look! It ___ outside.'", opts: ["rains","is raining","rain"], ans: 1, exp: "Con 'Look!' usamos Presente Continuo → 'is raining'." },
+            { q: "Negativa correcta:", opts: ["They isn't studying.","They aren't studying.","They don't studying."], ans: 1, exp: "Con 'they' el verbo 'to be' negativo es 'aren't'." },
+            { q: "Pregunta en progreso:", opts: ["Are you working now?","Do you working now?","You are working now?"], ans: 0, exp: "Inversión de 'to be': Are + sujeto + V-ing." }
+          ],
+          openCloze: [
+            { text: "She ___ typing an email at the moment.", ans: ["is"], exp: "Tercera persona singular con 'to be'." },
+            { text: "We are ___ watching TV right now.", ans: ["not"], exp: "Negación del presente continuo." }
+          ],
+          wordForm: [
+            { prompt: "There is a short ___ at ten o'clock.", root: "MEET", ans: ["meeting"], exp: "MEET → MEETING (reunión)." },
+            { prompt: "The room is very ___ during the test.", root: "QUIETLY", ans: ["quiet"], exp: "Adjetivo después de 'is': quiet." }
+          ],
+          kwt: [
+            { orig: "At the moment, Luis reads a book.", key: "IS", prefix: "At the moment, Luis ", suffix: " a book.", ans: ["is reading"], exp: "Acción en progreso → 'is reading'." },
+            { orig: "They are not talking right now.", key: "QUIET", prefix: "They are ", suffix: " right now.", ans: ["staying quiet","being quiet","keeping quiet"], exp: "Equivalente a no estar hablando." }
+          ]
+        }
+      },
+      {
+        id: "A1-U3",
+        title: "U3: Sustantivos Contables, Incontables y There is/are",
+        scene: "scene-cafe",
+        topics: "some / any • much / many • a lot of • there is / there are",
+        formula: "There is + singular/incontable | There are + plural | any (neg./preg.) • some (afirm.)",
+        reading: "There is some milk in the fridge, and there are three apples on the table. We do not have any sugar left.",
+        readingEs: "Der is sam milk in de frich, and der ar zri á-pols on de téi-bol. Ui du not jav é-ni shú-gar left.",
+        readingTr: "Hay algo de leche en el refrigerador y hay tres manzanas sobre la mesa. No nos queda nada de azúcar.",
+        tip: "Sustantivos como 'water', 'information', 'money' y 'advice' son incontables en inglés (siempre en singular).",
+        vocab: [
+          ["fridge","frich","refrigerador"],
+          ["sugar","shú-gar","azúcar"],
+          ["bottle","bó-tol","botella"],
+          ["slice","sláis","rebanada"],
+          ["plenty","plén-ti","bastante / mucho"],
+          ["empty","émp-ti","vacío"],
+          ["bread","bred","pan"],
+          ["cheese","chis","queso"]
+        ],
+        sceneLines: [
+          { sp:"oliver", en:"Is there any coffee left in the kitchen?", es:"Is der é-ni kó-fi left in de kí-chen?", tr:"¿Queda algo de café en la cocina?" },
+          { sp:"mia", en:"Yes, there is a little, and there are some biscuits too.", es:"Yes, der is a lí-tol, and der ar sam bís-kits tu.", tr:"Sí, hay un poco y también hay unas galletas." },
+          { sp:"oliver", en:"How many chairs do we need for the guests?", es:"Jáu mé-ni chers du ui nid for de guests?", tr:"¿Cuántas sillas necesitamos para los invitados?" },
+          { sp:"mia", en:"We need six, and we don't have much time left.", es:"Ui nid siks, and ui dont jav mach taim left.", tr:"Necesitamos seis y no nos queda mucho tiempo." },
+          { sp:"oliver", en:"Let's set the table right now.", es:"Lets set de téi-bol rait náu.", tr:"Pongamos la mesa ahora mismo." }
+        ],
+        writingPrompt: "Describe qué hay en tu cocina usando 'there is', 'there are', 'some' y 'any'.",
+        speakingTarget: "There is some water, and there are two bottles on the table.",
+        speakingEs: "Der is sam uó-ter, and der ar tu bó-tols on de téi-bol.",
+        exam: {
+          mcq: [
+            { q: "Incontable en negativa: 'We don't have ___ bread.'", opts: ["a","any","many"], ans: 1, exp: "En negativas incontables usamos 'any'." },
+            { q: "Pregunta de cantidad plural: '___ apples are there?'", opts: ["How much","How many","How some"], ans: 1, exp: "Contables plurales → 'How many'." },
+            { q: "Afirmativa singular: '___ a cup on the desk.'", opts: ["There are","There is","They are"], ans: 1, exp: "Singular → 'There is'." }
+          ],
+          openCloze: [
+            { text: "There ___ five chairs around the table.", ans: ["are"], exp: "Plural contable → 'are'." },
+            { text: "How ___ water do you drink a day?", ans: ["much"], exp: "'water' es incontable → 'much'." }
+          ],
+          wordForm: [
+            { prompt: "The bottle is completely ___.", root: "EMPTINESS", ans: ["empty"], exp: "Adjetivo: empty." },
+            { prompt: "Cut two ___ of bread, please.", root: "SLICE", ans: ["slices"], exp: "Plural contable: slices." }
+          ],
+          kwt: [
+            { orig: "We have no milk in the fridge.", key: "ANY", prefix: "We don't have ", suffix: " in the fridge.", ans: ["any milk"], exp: "'have no' = 'don't have any'." },
+            { orig: "There are a lot of books on the shelf.", key: "MANY", prefix: "There are ", suffix: " on the shelf.", ans: ["many books"], exp: "'a lot of' + plural contable = 'many'." }
+          ]
+        }
+      },
+      {
+        id: "A1-U4",
+        title: "U4: Can / Can't y Comparativos Básicos",
+        scene: "scene-travel",
+        topics: "habilidad (can) • adjetivo + -er / more + adjetivo • than",
+        formula: "can/can't + verbo base | Comparativo: tall → taller than | modern → more modern than",
+        reading: "I can speak Spanish and a little English. The metro is faster than the bus, and this hotel is more comfortable than the old one.",
+        readingEs: "Ai kan spik Spá-nish and a lí-tol Ín-glish. De mé-trou is fás-ter dan de bas, and dis jou-tél is mor kóm-for-ta-bol dan di óuld uan.",
+        readingTr: "Puedo hablar español y un poco de inglés. El metro es más rápido que el autobús y este hotel es más cómodo que el anterior.",
+        tip: "Nunca uses 'more' junto con '-er' (es 'faster', NO 'more faster').",
+        vocab: [
+          ["faster","fás-ter","más rápido"],
+          ["cheaper","chí-per","más barato"],
+          ["comfortable","kóm-for-ta-bol","cómodo"],
+          ["noisy","nói-zi","ruidoso"],
+          ["friendly","frénd-li","amable"],
+          ["heavy","jé-vi","pesado"],
+          ["nearby","nír-bai","cercano"],
+          ["ticket","tí-ket","boleto"]
+        ],
+        sceneLines: [
+          { sp:"mia", en:"Can we take the metro to the centre?", es:"Kan ui teik de mé-trou tu de sén-ter?", tr:"¿Podemos tomar el metro al centro?" },
+          { sp:"oliver", en:"Yes, it is much faster than taking a taxi.", es:"Yes, it is mach fás-ter dan téi-king a ták-si.", tr:"Sí, es mucho más rápido que tomar un taxi." },
+          { sp:"mia", en:"Is it cheaper too?", es:"Is it chí-per tu?", tr:"¿Es más barato también?" },
+          { sp:"oliver", en:"Yes, and the new station is more comfortable than the old one.", es:"Yes, and de niu stéi-shon is mor kóm-for-ta-bol dan di óuld uan.", tr:"Sí, y la estación nueva es más cómoda que la antigua." },
+          { sp:"mia", en:"Great, I can buy our tickets right now.", es:"Greit, ai kan bai áu-er tí-kets rait náu.", tr:"Genial, puedo comprar nuestros boletos ahora mismo." }
+        ],
+        writingPrompt: "Escribe 2 oraciones con 'can/can't' y 2 comparando el metro con el autobús.",
+        speakingTarget: "The metro is faster and cheaper than the bus.",
+        speakingEs: "De mé-trou is fás-ter and chí-per dan de bas.",
+        exam: {
+          mcq: [
+            { q: "Habilidad correcta: 'She ___ swim very well.'", opts: ["can","cans","to can"], ans: 0, exp: "'can' es invariable y va seguido de verbo base." },
+            { q: "Comparativo corto: 'Today is ___ than yesterday.'", opts: ["more cold","colder","coldest"], ans: 1, exp: "Adjetivo de 1 sílaba: '-er than'." },
+            { q: "Comparativo largo: 'This chair is ___ than that one.'", opts: ["comfortabler","more comfortable","most comfortable"], ans: 1, exp: "Adjetivos largos usan 'more + adjetivo'." }
+          ],
+          openCloze: [
+            { text: "My bag is heavier ___ yours.", ans: ["than"], exp: "Palabra clave de comparación: 'than'." },
+            { text: "He ___ drive yet; he is only fifteen.", ans: ["can't","cannot"], exp: "Incapacidad en presente." }
+          ],
+          wordForm: [
+            { prompt: "The staff here are very ___.", root: "FRIEND", ans: ["friendly"], exp: "FRIEND → FRIENDLY (amable)." },
+            { prompt: "The street is too ___ at night.", root: "NOISE", ans: ["noisy"], exp: "NOISE → NOISY (ruidoso)." }
+          ],
+          kwt: [
+            { orig: "The bus is slower than the train.", key: "FASTER", prefix: "The train is ", suffix: " the bus.", ans: ["faster than"], exp: "Inversión de comparativo → 'faster than'." },
+            { orig: "I know how to play the guitar.", key: "CAN", prefix: "I ", suffix: " the guitar.", ans: ["can play"], exp: "Habilidad → 'can play'." }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    id: "A2",
+    name: "A2 Elementary",
+    core: true,
+    units: [
+      {
+        id: "A2-U1",
+        title: "U1: Pasado Simple y Planes (Going to)",
+        scene: "scene-travel",
+        topics: "past simple (reg./irreg.) • didn't + V • be going to",
+        formula: "Past: V2 / didn't + V | Plan: am/is/are going to + V",
+        reading: "Yesterday we visited the museum and took great photos. Tomorrow we are going to travel to Puebla by bus.",
+        readingEs: "Yes-ter-déi ui ví-si-ted de miu-zí-am and tuk greit fóu-tous. Tu-mó-rou ui ar góu-ing tu trá-vel tu Pué-bla bai bas.",
+        readingTr: "Ayer visitamos el museo y tomamos excelentes fotos. Mañana vamos a viajar a Puebla en autobús.",
+        tip: "Después de 'didn't' o 'Did', el verbo regresa siempre a su forma base ('didn't go', NO 'didn't went').",
+        vocab: [
+          ["journey","yér-ni","viaje"],
+          ["ticket","tí-ket","boleto"],
+          ["arrive","a-ráiv","llegar"],
+          ["pack","pak","empacar"],
+          ["stay","stei","quedarse"],
+          ["return","ri-térn","regresar"],
+          ["sightseeing","sáit-si-ing","turismo / visitar lugares"],
+          ["suitcase","sút-keis","maleta"]
+        ],
+        sceneLines: [
+          { sp:"mia", en:"Did you pack your suitcase last night?", es:"Did iu pak yor sút-keis last nait?", tr:"¿Empacaste tu maleta anoche?" },
+          { sp:"oliver", en:"Yes, and I bought the return tickets online.", es:"Yes, and ai bot de ri-térn tí-kets on-láin.", tr:"Sí, y compré los boletos de regreso en línea." },
+          { sp:"mia", en:"We are going to leave at seven tomorrow morning.", es:"Ui ar góu-ing tu liv at sé-ven tu-mó-rou mór-ning.", tr:"Vamos a salir a las siete mañana por la mañana." },
+          { sp:"oliver", en:"If the traffic is light, we will arrive before ten.", es:"If de trá-fik is lait, ui uil a-ráiv bi-fór ten.", tr:"Si el tráfico está ligero, llegaremos antes de las diez." },
+          { sp:"mia", en:"I am excited to do some sightseeing.", es:"Ai am ik-sái-ted tu du sam sáit-si-ing.", tr:"Me emociona hacer un poco de turismo." }
+        ],
+        writingPrompt: "Escribe qué hiciste ayer (2 verbos en pasado) y qué vas a hacer el fin de semana con 'going to'.",
+        speakingTarget: "Yesterday we visited the museum, and tomorrow we are going to travel.",
+        speakingEs: "Yes-ter-déi ui ví-si-ted de miu-zí-am, and tu-mó-rou ui ar góu-ing tu trá-vel.",
+        exam: {
+          mcq: [
+            { q: "Pasado irregular: 'We ___ to the park yesterday.'", opts: ["go","went","going"], ans: 1, exp: "El pasado de 'go' es 'went'." },
+            { q: "Negativa en pasado:", opts: ["He didn't went.","He didn't go.","He don't went."], ans: 1, exp: "Tras 'didn't' va el verbo base ('go')." },
+            { q: "Plan decidido: 'She ___ visit her aunt next week.'", opts: ["is going to","going to","will going"], ans: 0, exp: "Estructura: be + going to + verbo base." }
+          ],
+          openCloze: [
+            { text: "She is ___ to call you tonight.", ans: ["going"], exp: "Plan futuro con 'going to'." },
+            { text: "___ you enjoy the trip last weekend?", ans: ["Did"], exp: "Auxiliar para preguntas en pasado simple." }
+          ],
+          wordForm: [
+            { prompt: "Our ___ took two hours by bus.", root: "JOURNEYS", ans: ["journey"], exp: "Sustantivo singular: journey." },
+            { prompt: "We booked a ___ ticket for Sunday.", root: "RETURNING", ans: ["return"], exp: "Colocación: 'return ticket'." }
+          ],
+          kwt: [
+            { orig: "We plan to visit Puebla tomorrow.", key: "GOING", prefix: "We are ", suffix: " Puebla tomorrow.", ans: ["going to visit"], exp: "Plan futuro → 'going to visit'." },
+            { orig: "I did not see Ana at the station.", key: "DIDN'T", prefix: "I ", suffix: " Ana at the station.", ans: ["didn't see"], exp: "Contracción negativa en pasado → 'didn't see'." }
+          ]
+        }
+      },
+      {
+        id: "A2-U2",
+        title: "U2: Pasado Continuo vs. Pasado Simple",
+        scene: "scene-office",
+        topics: "was/were + V-ing • when / while • acción interrumpida",
+        formula: "While + was/were V-ing (acción larga), Past Simple (acción corta que interrumpe)",
+        reading: "I was walking home when it started to rain. While Oliver was cooking dinner, Mia called with great news.",
+        readingEs: "Ai uós uó-king jóum uen it stár-ted tu rein. Uáil Ó-li-ver uós kú-king dí-ner, Mí-a kold uiz greit nius.",
+        readingTr: "Estaba caminando a casa cuando empezó a llover. Mientras Oliver preparaba la cena, Mia llamó con buenas noticias.",
+        tip: "Usa 'while' antes de la acción larga (was/were + -ing) y 'when' antes del evento corto en pasado simple.",
+        vocab: [
+          ["suddenly","sá-den-li","de repente"],
+          ["interrupt","in-te-rápt","interrumpir"],
+          ["happen","já-pen","suceder / pasar"],
+          ["umbrella","am-bré-la","paraguas"],
+          ["drop","drop","dejar caer"],
+          ["cross","kros","cruzar"],
+          ["hurry","já-ri","apresurarse"],
+          ["loud","láud","fuerte / ruidoso"]
+        ],
+        sceneLines: [
+          { sp:"oliver", en:"What were you doing when the power went out?", es:"Uat uer iu dú-ing uen de páu-er uent áut?", tr:"¿Qué estabas haciendo cuando se fue la luz?" },
+          { sp:"mia", en:"I was saving my file when the screen suddenly turned black.", es:"Ai uós séi-ving mai fáil uen de skrin sá-den-li térnd blak.", tr:"Estaba guardando mi archivo cuando la pantalla se puso negra de repente." },
+          { sp:"oliver", en:"Did you lose your work?", es:"Did iu lus yor uérk?", tr:"¿Perdiste tu trabajo?" },
+          { sp:"mia", en:"Thankfully no—while it was restarting, the autosave kept it.", es:"Zánk-fu-li nou—uáil it uós ri-stár-ting, di ó-to-seiv kept it.", tr:"Por suerte no; mientras se reiniciaba, el autoguardado lo conservó." },
+          { sp:"oliver", en:"What a relief!", es:"Uat a ri-líf!", tr:"¡Qué alivio!" }
+        ],
+        writingPrompt: "Escribe 2 oraciones contando una situación en pasado usando 'while' y 'when'.",
+        speakingTarget: "I was walking home when it suddenly started to rain.",
+        speakingEs: "Ai uós uó-king jóum uen it sá-den-li stár-ted tu rein.",
+        exam: {
+          mcq: [
+            { q: "Acción interrumpida: 'I ___ TV when the phone rang.'", opts: ["watched","was watching","am watching"], ans: 1, exp: "La acción larga en progreso va en pasado continuo." },
+            { q: "Conector de acción larga:", opts: ["While","When","Suddenly"], ans: 0, exp: "'While' introduce típicamente el pasado continuo." },
+            { q: "Concordancia plural: 'They ___ waiting outside.'", opts: ["was","were","are"], ans: 1, exp: "Plural en pasado continuo → 'were'." }
+          ],
+          openCloze: [
+            { text: "She was cooking ___ the guests arrived.", ans: ["when"], exp: "Introduce el evento corto en pasado simple." },
+            { text: "___ I was driving, I saw a rainbow.", ans: ["While"], exp: "Introduce la acción larga en progreso." }
+          ],
+          wordForm: [
+            { prompt: "The music stopped ___.", root: "SUDDEN", ans: ["suddenly"], exp: "SUDDEN → SUDDENLY (adverbio)." },
+            { prompt: "Sorry for the ___ during your call.", root: "INTERRUPT", ans: ["interruption"], exp: "Sustantivo: interruption." }
+          ],
+          kwt: [
+            { orig: "During my walk home, I met Carlos.", key: "WHILE", prefix: "I met Carlos ", suffix: " home.", ans: ["while I was walking"], exp: "'During my walk' → 'while I was walking'." },
+            { orig: "He started reading, and then the lights went out.", key: "WHEN", prefix: "He was reading ", suffix: " went out.", ans: ["when the lights"], exp: "Interrupción → 'when the lights'." }
+          ]
+        }
+      },
+      {
+        id: "A2-U3",
+        title: "U3: Superlativos y Comparaciones (as... as)",
+        scene: "scene-cafe",
+        topics: "the -est / the most • irregulars (best/worst) • as + adj + as",
+        formula: "Superlativo: the + adj-est / the most + adj | Igualdad: as + adjetivo + as",
+        reading: "This is the best cafe in the neighbourhood. It is not as expensive as the downtown hotel, and the service is the most friendly.",
+        readingEs: "Dis is de best ká-fei in de néi-bor-jud. It is not as iks-pén-siv as de dáun-taun jou-tél, and de sér-vis is de moust frénd-li.",
+        readingTr: "Esta es la mejor cafetería del vecindario. No es tan cara como el hotel del centro y el servicio es el más amable.",
+        tip: "No olvides usar siempre 'the' antes de un superlativo ('the best', 'the biggest', 'the most useful').",
+        vocab: [
+          ["neighbourhood","néi-bor-jud","vecindario"],
+          ["expensive","iks-pén-siv","caro"],
+          ["service","sér-vis","servicio"],
+          ["crowded","kráu-ded","lleno / concurrido"],
+          ["popular","pó-piu-lar","popular"],
+          ["worst","uerst","el peor"],
+          ["best","best","el mejor"],
+          ["modern","mó-dern","moderno"]
+        ],
+        sceneLines: [
+          { sp:"mia", en:"This is definitely the best coffee shop nearby.", es:"Dis is dé-fi-nit-li de best kó-fi shop nír-bai.", tr:"Esta es definitivamente la mejor cafetería cercana." },
+          { sp:"oliver", en:"And it is not as crowded as the place on the main street.", es:"And it is not as kráu-ded as de pleis on de mein strit.", tr:"Y no está tan llena como el lugar de la calle principal." },
+          { sp:"mia", en:"What is the most popular dish here?", es:"Uat is de moust pó-piu-lar dish jir?", tr:"¿Cuál es el platillo más popular aquí?" },
+          { sp:"oliver", en:"The avocado toast—and it is also the cheapest option.", es:"Di a-vo-ká-dou toust—and it is ól-sou de chí-pest óp-shon.", tr:"El pan con aguacate, y también es la opción más barata." },
+          { sp:"mia", en:"Then let's order two!", es:"Den lets ór-der tu!", tr:"¡Entonces pidamos dos!" }
+        ],
+        writingPrompt: "Compara dos lugares de tu ciudad usando 'the best', 'the most...' y 'not as ... as'.",
+        speakingTarget: "This cafe is the best, and it is not as expensive as the hotel.",
+        speakingEs: "Dis ká-fei is de best, and it is not as iks-pén-siv as de jou-tél.",
+        exam: {
+          mcq: [
+            { q: "Superlativo irregular de 'good':", opts: ["the goodest","the best","the better"], ans: 1, exp: "good → better → the best." },
+            { q: "Igualdad negativa: 'It is not ___ big ___ my house.'", opts: ["as / as","more / than","the / of"], ans: 0, exp: "Estructura fija: 'not as + adjetivo + as'." },
+            { q: "Superlativo largo: 'That is ___ movie of the year.'", opts: ["the interestingest","the most interesting","most interesting than"], ans: 1, exp: "Adjetivos largos: 'the most + adjetivo'." }
+          ],
+          openCloze: [
+            { text: "Monday is the ___ day of my week.", ans: ["busiest","worst","best"], exp: "Superlativo después de 'the'." },
+            { text: "This phone is as fast ___ the new model.", ans: ["as"], exp: "Segundo 'as' de la comparación de igualdad." }
+          ],
+          wordForm: [
+            { prompt: "The metro is very ___ at six o'clock.", root: "CROWD", ans: ["crowded"], exp: "CROWD → CROWDED (lleno de gente)." },
+            { prompt: "It is a ___ choice among students.", root: "POPULARITY", ans: ["popular"], exp: "Adjetivo: popular." }
+          ],
+          kwt: [
+            { orig: "No other hotel in town is cheaper than this one.", key: "CHEAPEST", prefix: "This is ", suffix: " hotel in town.", ans: ["the cheapest"], exp: "Superlativo → 'the cheapest'." },
+            { orig: "My old laptop is slower than my new laptop.", key: "FAST", prefix: "My old laptop is not ", suffix: " my new laptop.", ans: ["as fast as"], exp: "Igualdad negativa → 'as fast as'." }
+          ]
+        }
+      },
+      {
+        id: "A2-U4",
+        title: "U4: Modales Básicos (Have to, Should, Might)",
+        scene: "scene-office",
+        topics: "have to / don't have to • should • might / will (predicción)",
+        formula: "have to (obligación) | should (consejo) | might (posibilidad)",
+        reading: "You should bring a jacket because it might rain later. Tomorrow we have to finish the form, but we don't have to send it until Monday.",
+        readingEs: "Iu shud bring a yá-ket bi-kós it mait rein léi-ter. Tu-mó-rou ui jav tu fí-nish de form, bat ui dont jav tu send it an-tíl Mán-dei.",
+        readingTr: "Deberías traer chamarra porque podría llover más tarde. Mañana tenemos que terminar el formulario, pero no tenemos que enviarlo hasta el lunes.",
+        tip: "Después de 'should', 'might' y 'will', el verbo va siempre en forma base sin 'to' ni '-s'.",
+        vocab: [
+          ["jacket","yá-ket","chamarra"],
+          ["weather","ué-der","clima"],
+          ["form","form","formulario"],
+          ["early","ér-li","temprano"],
+          ["forgot","for-gót","olvidó"],
+          ["check","chek","revisar"],
+          ["maybe","méi-bi","tal vez"],
+          ["rest","rest","descansar"]
+        ],
+        sceneLines: [
+          { sp:"oliver", en:"You look tired; you should get some rest tonight.", es:"Iu luk táierd; iu shud guet sam rest tu-náit.", tr:"Te ves cansado; deberías descansar un poco esta noche." },
+          { sp:"mia", en:"I know, but I have to check the final form first.", es:"Ai nóu, bat ai jav tu chek de fái-nal form ferst.", tr:"Lo sé, pero primero tengo que revisar el formulario final." },
+          { sp:"oliver", en:"It might take only ten minutes if we do it together.", es:"It mait teik óun-li ten mí-nits if ui du it tu-gué-der.", tr:"Podría tomar solo diez minutos si lo hacemos juntos." },
+          { sp:"mia", en:"Really? Then we won't have to stay late.", es:"Rí-li? Den ui uónt jav tu stei leit.", tr:"¿En serio? Entonces no tendremos que quedarnos tarde." },
+          { sp:"oliver", en:"Exactly—bring your jacket because it might rain.", es:"Ig-zákt-li—bring yor yá-ket bi-kós it mait rein.", tr:"Exacto; trae tu chamarra porque podría llover." }
+        ],
+        writingPrompt: "Dale 3 consejos a un amigo usando 'should', 'have to' y 'might'.",
+        speakingTarget: "You should take a jacket because it might rain later.",
+        speakingEs: "Iu shud teik a yá-ket bi-kós it mait rein léi-ter.",
+        exam: {
+          mcq: [
+            { q: "Consejo: 'You ___ drink more water.'", opts: ["should","should to","musts"], ans: 0, exp: "'should' + verbo base sin 'to'." },
+            { q: "Posibilidad futura: 'It ___ snow tonight.'", opts: ["might","has","shoulds"], ans: 0, exp: "'might' expresa posibilidad." },
+            { q: "Obligación negativa (no necesario): 'You ___ pay today.'", opts: ["don't have to","not have to","haven't to"], ans: 0, exp: "Presente simple negativo de 'have to'." }
+          ],
+          openCloze: [
+            { text: "He ___ to wear a uniform at school.", ans: ["has"], exp: "3ra persona singular de 'have to' → 'has to'." },
+            { text: "You should ___ your email before sending it.", ans: ["check"], exp: "Verbo base tras 'should'." }
+          ],
+          wordForm: [
+            { prompt: "The ___ forecast looks sunny.", root: "WEATHERS", ans: ["weather"], exp: "Colocación: 'weather forecast'." },
+            { prompt: "Take a short ___ after studying.", root: "RESTING", ans: ["rest"], exp: "Sustantivo: rest." }
+          ],
+          kwt: [
+            { orig: "Perhaps she will arrive early.", key: "MIGHT", prefix: "She ", suffix: " early.", ans: ["might arrive"], exp: "'Perhaps ... will' → 'might' + verbo base." },
+            { orig: "It is a good idea to sleep eight hours.", key: "SHOULD", prefix: "You ", suffix: " eight hours.", ans: ["should sleep"], exp: "Consejo → 'should sleep'." }
+          ]
+        }
+      }
+    ]
+  },
+  {
     id: "B1",
     name: "B1 Preliminary",
     core: true,
@@ -615,100 +1029,6 @@ const LEVELS = [
           kwt: [
             { orig: "They invented an ingenious workaround.", key: "CAME", prefix: "They ", suffix: " ingenious workaround.", ans: ["came up with an"], exp: "Phrasal verb → 'came up with an' (4 palabras)." },
             { orig: "I refuse to tolerate rude behaviour any longer.", key: "PUT", prefix: "I refuse to ", suffix: " rude behaviour.", ans: ["put up with"], exp: "Phrasal verb de 3 palabras → 'put up with' (3 palabras)." }
-          ]
-        }
-      }
-    ]
-  },
-  {
-    id: "A1",
-    name: "A1 Base",
-    core: false,
-    units: [
-      {
-        id: "A1-U1",
-        title: "U1: Presente Simple y Rutinas",
-        scene: "scene-cafe",
-        topics: "to be • rutinas • -s en 3ra persona",
-        formula: "I/You/We/They + V | He/She/It + V-s",
-        reading: "I drink coffee in the morning, and Mia works from home.",
-        readingEs: "Ai drink kó-fi in de mór-ning, and Mí-a uérks from jóum.",
-        readingTr: "Tomo café por la mañana y Mia trabaja desde casa.",
-        tip: "Recuerda la '-s' en tercera persona singular del presente simple.",
-        vocab: [
-          ["routine","ru-tín","rutina"],
-          ["usually","iú-shua-li","usualmente"],
-          ["early","ér-li","temprano"],
-          ["schedule","ské-diul","horario"],
-          ["habit","já-bit","hábito"],
-          ["commute","ko-miút","trasladarse"]
-        ],
-        sceneLines: [
-          { sp:"oliver", en:"What time do you start work?", es:"Uat taim du iu start uérk?", tr:"¿A qué hora empiezas a trabajar?" },
-          { sp:"mia", en:"I usually start at nine.", es:"Ai iú-shua-li start at náin.", tr:"Normalmente empiezo a las nueve." }
-        ],
-        writingPrompt: "Escribe 2 oraciones sobre tu rutina diaria.",
-        speakingTarget: "I usually drink coffee at eight.",
-        speakingEs: "Ai iú-shua-li drink kó-fi at éit.",
-        exam: {
-          mcq: [
-            { q: "Completa: 'He ___ tea every day.'", opts: ["drink","drinks","drinking"], ans: 1, exp: "3ra persona singular lleva -s." }
-          ],
-          openCloze: [
-            { text: "They ___ in Madrid.", ans: ["live"], exp: "Presente simple plural." }
-          ],
-          wordForm: [
-            { prompt: "She has a strict ___.", root: "HABITUAL", ans: ["habit"], exp: "Sustantivo: habit." }
-          ],
-          kwt: [
-            { orig: "Every morning I read the news.", key: "USUALLY", prefix: "I ", suffix: " the news.", ans: ["usually read"], exp: "Adverbio de frecuencia antes del verbo." }
-          ]
-        }
-      }
-    ]
-  },
-  {
-    id: "A2",
-    name: "A2 Base",
-    core: false,
-    units: [
-      {
-        id: "A2-U1",
-        title: "U1: Pasado Simple y Planes",
-        scene: "scene-travel",
-        topics: "past simple • going to • conectores básicos",
-        formula: "Past: V2 / didn't + V | Plan: am/is/are going to + V",
-        reading: "Yesterday we visited the museum, and tomorrow we are going to travel.",
-        readingEs: "Yes-ter-déi ui ví-si-ted de miu-zí-am, and tu-mó-rou ui ar góu-ing tu trá-vel.",
-        readingTr: "Ayer visitamos el museo y mañana vamos a viajar.",
-        tip: "Usa 'going to' para planes decididos.",
-        vocab: [
-          ["journey","yér-ni","viaje"],
-          ["ticket","tí-ket","boleto"],
-          ["arrive","a-ráiv","llegar"],
-          ["pack","pak","empacar"],
-          ["stay","stei","quedarse"],
-          ["return","ri-térn","regresar"]
-        ],
-        sceneLines: [
-          { sp:"mia", en:"Did you pack your bag?", es:"Did iu pak yor bag?", tr:"¿Empacaste tu maleta?" },
-          { sp:"oliver", en:"Yes, we are going to leave at seven.", es:"Yes, ui ar góu-ing tu liv at sé-ven.", tr:"Sí, vamos a salir a las siete." }
-        ],
-        writingPrompt: "Escribe qué hiciste ayer y qué vas a hacer mañana.",
-        speakingTarget: "We are going to arrive on time.",
-        speakingEs: "Ui ar góu-ing tu a-ráiv on taim.",
-        exam: {
-          mcq: [
-            { q: "Completa: 'We ___ to the park yesterday.'", opts: ["go","went","going"], ans: 1, exp: "Pasado de go es went." }
-          ],
-          openCloze: [
-            { text: "She is ___ to call later.", ans: ["going"], exp: "Estructura going to." }
-          ],
-          wordForm: [
-            { prompt: "Our ___ took two hours.", root: "JOURNEYS", ans: ["journey"], exp: "Sustantivo singular." }
-          ],
-          kwt: [
-            { orig: "We plan to visit Rome.", key: "GOING", prefix: "We are ", suffix: " Rome.", ans: ["going to visit"], exp: "Plan futuro con going to." }
           ]
         }
       }

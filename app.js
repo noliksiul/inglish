@@ -63,7 +63,7 @@ function currentUnit() {
 }
 
 function coreCompletedCount() {
-  const coreIds = ["B1-U1","B1-U2","B1-U3","B1-U4","B2-U1","B2-U2","B2-U3","B2-U4","C1-U1","C1-U2","C1-U3","C1-U4"];
+  const coreIds = ["A1-U1","A1-U2","A1-U3","A1-U4","A2-U1","A2-U2","A2-U3","A2-U4","B1-U1","B1-U2","B1-U3","B1-U4","B2-U1","B2-U2","B2-U3","B2-U4","C1-U1","C1-U2","C1-U3","C1-U4"];
   return coreIds.filter(id => state.completedUnits.includes(id)).length;
 }
 
@@ -251,7 +251,7 @@ function toggleBaseLevels() {
 function renderHeader() {
   document.getElementById("xpPill").textContent = "⚡ " + state.xp + " XP";
   document.getElementById("streakPill").textContent = "🔥 Racha: " + state.streak + " día" + (state.streak > 1 ? "s" : "");
-  document.getElementById("unitsPill").textContent = "📘 " + coreCompletedCount() + "/12 B1→C1";
+  document.getElementById("unitsPill").textContent = "📘 " + coreCompletedCount() + "/20 A1→C1";
   const aiPill = document.getElementById("aiPill");
   if (state.apiKey) {
     aiPill.textContent = "✨ Gemini AI ON";
@@ -946,7 +946,7 @@ function masterWord(idx) {
 
 function renderBadges() {
   const doneCore = coreCompletedCount();
-  const pct = Math.round((doneCore / 12) * 100);
+  const pct = Math.round((doneCore / 20) * 100);
   const b1Done = ["B1-U1","B1-U2","B1-U3","B1-U4"].filter(id => state.completedUnits.includes(id)).length;
   const b2Done = ["B2-U1","B2-U2","B2-U3","B2-U4"].filter(id => state.completedUnits.includes(id)).length;
   const c1Done = ["C1-U1","C1-U2","C1-U3","C1-U4"].filter(id => state.completedUnits.includes(id)).length;
@@ -954,7 +954,7 @@ function renderBadges() {
   document.getElementById("tab-badges").innerHTML = `
     <h3 style="margin-top:0;">🏅 Logros e Insignias B1 → C1</h3>
     <div class="subcard">
-      <strong>Progreso Oficial B1 → C1: ${doneCore}/12 unidades (${pct}%)</strong>
+      <strong>Progreso Oficial A1 → C1: ${doneCore}/20 unidades (${pct}%)</strong>
       <div style="color:var(--muted);font-size:0.86rem;margin-top:4px;">B1: ${b1Done}/4 • B2: ${b2Done}/4 • C1: ${c1Done}/4</div>
       <div class="prog-track"><div class="prog-fill" style="width:${pct}%"></div></div>
     </div>
